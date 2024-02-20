@@ -1,3 +1,3 @@
 # Publikationen
 
-* Müllvermeidung
+No news, are good news!
