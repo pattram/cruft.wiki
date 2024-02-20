@@ -1,4 +1,4 @@
 * [Home](https://github.com/pattram/trash/wiki)
 * [Termine](https://github.com/pattram/trash/wiki/appointments)
-* [Publikationen](https://github.com/pattram/trash/wiki/publications)
+* [Materialien](https://github.com/pattram/trash/wiki/materials)
 * [Diskussionen](https://github.com/pattram/trash/discussions)
