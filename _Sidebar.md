@@ -1,3 +1,3 @@
-* [Termine](https://gams.uni-graz.at)
+* [Termine](https://github.com/pattram/trash/wiki/appointments)
 * Publikationen
 * Diskussionen
