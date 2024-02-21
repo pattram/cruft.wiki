@@ -1,4 +1,4 @@
-# Initiativgruppe zur Müllverbrennung in Graz <img src="https://github.com/pattram/trash/blob/main/images/trash.jpg" width="50" height="50" />
+# <img src="https://github.com/pattram/trash/blob/main/images/trash.jpg" width="50" height="50" /> Initiativgruppe zur Müllverbrennung in Graz 
 
 <br/>
 Willkommen auf unserer Seite!
