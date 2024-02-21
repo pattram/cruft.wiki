@@ -1,5 +1,5 @@
 * [Home](https://github.com/pattram/cruft/wiki)
 * [Aktuelles](https://github.com/pattram/cruft/wiki/issues)
-* [Termine](https://github.com/pattram/trash/cruft/appointments)
+* [Termine](https://github.com/pattram/cruft/wiki/appointments)
 * [Materialien](https://github.com/pattram/cruft/wiki/materials)
 * [Diskussionen](https://github.com/pattram/cruft/discussions)
