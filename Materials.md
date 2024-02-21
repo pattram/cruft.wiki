@@ -4,7 +4,7 @@
 # Links
 ## Wikipedia
 [Müllverbrennung](https://de.wikipedia.org/wiki/M%C3%BCllverbrennung)
-[Müllsortieranlagen]https://de.wikipedia.org/wiki/M%C3%BCllsortieranlage)
+[Müllsortieranlagen](https://de.wikipedia.org/wiki/M%C3%BCllsortieranlage)
 [Mülltrennung](https://de.wikipedia.org/wiki/M%C3%BClltrennung)
 
 # Literaturempfehlungen
