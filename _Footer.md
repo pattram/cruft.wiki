@@ -1,1 +1,1 @@
-Impressum: 
+Impressum: Initiativgruppe Müllverbrennung, Zustelladressen:  Am Weiher 27, 9999 Walddorf
