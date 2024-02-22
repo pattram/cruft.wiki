@@ -1,1 +1,1 @@
-Impressum: Initiativgruppe Müllverbrennung, cruft24@gmail.com
+Impressum: Initiativgruppe Müllverbrennung, http://tinyurl.com/cruft25, cruft24@gmail.com
