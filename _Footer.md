@@ -1,1 +1,1 @@
-Impressum: Initiativgruppe Müllverbrennung, Zustelladressen:  Am Weiher 27, 9999 Walddorf
+Impressum: Initiativgruppe Müllverbrennung, cruft24@gmail.com
