@@ -3,5 +3,5 @@
 * [Empfehlungen des Klimarates](https://github.com/pattram/cruft/wiki/Climate-Council-recommendations)
 * [Aktuelles](https://github.com/pattram/cruft/wiki/issues)
 * [Termine](https://github.com/pattram/cruft/wiki/appointments)
-* [Quellen und Materialien](https://github.com/pattram/cruft/wiki/materials)
+* [Quellen und Materialien](https://github.com/pattram/cruft/wiki/sources-and-materials)
 * [Diskussionen](https://github.com/pattram/cruft/discussions)
