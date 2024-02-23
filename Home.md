@@ -3,8 +3,9 @@
 <br/>
 Willkommen auf unserer Seite!
 <br/><br/>
-[!IMPORTANT]
-bla bla <br/>
+> [!IMPORTANT]
+> bla bla <br/>
+
 :warning: **Ziel dieser Initiative** ist Versammlung von Expert:innenwissen und Bürger:innenanliegen zur Unterstützung der politisch Verantwortlichen bei der Entscheidungsfindung zum Thema Müllverbrennung in Graz. Zusätzlich finden Sie auf dieser Seite Aktuelles bzw. Termine, Links und Publikationen und <br/>Diskussionsmöglichkeiten rund um das Thema Müllverbrennung in Graz.
 <br/><br/>
 
