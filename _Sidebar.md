@@ -2,5 +2,5 @@
 * [Bestandsaufname](https://github.com/pattram/cruft/wiki/stocktaking)
 * [Aktuelles](https://github.com/pattram/cruft/wiki/issues)
 * [Termine](https://github.com/pattram/cruft/wiki/appointments)
-* [Materialien](https://github.com/pattram/cruft/wiki/materials)
+* [Quellen und Materialien](https://github.com/pattram/cruft/wiki/materials)
 * [Diskussionen](https://github.com/pattram/cruft/discussions)
