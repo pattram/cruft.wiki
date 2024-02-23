@@ -2,6 +2,13 @@
 
 
 # Links
+
+## Global 2000
+
+* [Klima Bundesländer Report 2020](https://www.global2000.at/sites/global/files/Klima-Bundeslaender-Report-2020.pdf)
+* [So heizen die Landeshauptstädte. Global 2000 Klimareport](https://www.global2000.at/sites/global/files/GLOBAL%202000-Klimareport_So%20heizen%20die%20Landeshauptstaedte.pdf)
+
+
 ## Wikipedia
 
 * [Müllverbrennung](https://de.wikipedia.org/wiki/M%C3%BCllverbrennung)
