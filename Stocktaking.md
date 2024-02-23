@@ -36,6 +36,6 @@ Wenn wegen der Überschreitung der Immissionsgrenzwerte das Werk immer wieder st
 
 **Puntigam hat die schlechteste Luft von ganz Österreich!** 
 
-**Eine _Umweltverträglichkeitserklärung_ der Betreiber Energie Steiermark und Energie Graz soll vor dem Sommer fertig sein.**
+**Eine "Umweltverträglichkeitserklärung" der Betreiber Energie Steiermark und Energie Graz soll vor dem Sommer fertig sein.**
 
 **Wir erwarten, dass sie allen Grazer Bürger:innen zugänglich gemacht wird!**
