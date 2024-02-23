@@ -1,6 +1,6 @@
 * [Home](https://github.com/pattram/cruft/wiki)
 * [Bestandsaufname](https://github.com/pattram/cruft/wiki/stocktaking)
-* [Empfehlungen des Klimarates](https://github.com/pattram/cruft/wiki/Climate-Council-recommendations)
+* [Empfehlungen des Klimarates](https://github.com/pattram/cruft/wiki/climate-council-recommendations)
 * [Aktuelles](https://github.com/pattram/cruft/wiki/issues)
 * [Termine](https://github.com/pattram/cruft/wiki/appointments)
 * [Quellen und Materialien](https://github.com/pattram/cruft/wiki/sources-and-materials)
