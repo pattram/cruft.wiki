@@ -1,4 +1,5 @@
 * [Home](https://github.com/pattram/cruft/wiki)
+* [Bestandsaufname](https://github.com/pattram/cruft/wiki/stocktaking)
 * [Aktuelles](https://github.com/pattram/cruft/wiki/issues)
 * [Termine](https://github.com/pattram/cruft/wiki/appointments)
 * [Materialien](https://github.com/pattram/cruft/wiki/materials)
