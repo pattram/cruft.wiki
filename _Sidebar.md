@@ -1,4 +1,4 @@
-* [Home](https://github.com/pattram/cruft/wiki)
+* [Home](https://github.com/pattram/recital/wiki)
 * [Bestandsaufname](https://github.com/pattram/cruft/wiki/stocktaking)
 * [Empfehlungen des Klimarates](https://github.com/pattram/cruft/wiki/climate-council-recommendations)
 * [Quellen und Materialien](https://github.com/pattram/cruft/wiki/sources-and-materials)
