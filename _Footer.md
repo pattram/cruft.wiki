@@ -1,4 +1,4 @@
-Impressum: <span style="font-size:5px">Initiativgruppe Müllverbrennung<br/>
+Impressum: Initiativgruppe Müllverbrennung<br/>
 Günter Eisenhut (ARGE Luft Lärm) und Johannes Stigler (Informationsdesign), beide Graz<br/>Erreichbar über: cruft25@gmail.com</span>
 <br/>
 ---------------------------
