@@ -3,11 +3,14 @@
 
 ## Links
 
+### Allgemeines
+
+* [Nationaler Energie- und Klimaplan (NEKP) für Österreich](https://ccca.ac.at/fileadmin/00_DokumenteHauptmenue/02_Klimawissen/RefNEKP/Bericht/NEKP_Wissenschaftliche_Bewertung_der_Massnahmen_der_Stellungnahmen_Februar2024.pdf)
+
 ### Global 2000
 
 * [Klima Bundesländer Report 2020](https://www.global2000.at/sites/global/files/Klima-Bundeslaender-Report-2020.pdf)
 * [So heizen die Landeshauptstädte. Global 2000 Klimareport](https://www.global2000.at/sites/global/files/GLOBAL%202000-Klimareport_So%20heizen%20die%20Landeshauptstaedte.pdf)
-
 
 ### Wikipedia
 
