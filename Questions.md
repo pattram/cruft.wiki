@@ -1,4 +1,4 @@
-# Fragen an die Politiker:innen von der Inititative _Emissionsfreie Nahwärme für Graz_
+# Fragen an die Politiker:innen von der Inititative "Emissionsfreie Nahwärme für Graz"
 
 Bei der geplanten Müllverbrennungsanlage sind einige unserer Fragen an das Umweltamt
 unbeantwortet geblieben:
