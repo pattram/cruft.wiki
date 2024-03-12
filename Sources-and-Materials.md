@@ -7,6 +7,9 @@
 
 * [Nationaler Energie- und Klimaplan (NEKP) für Österreich](https://ccca.ac.at/fileadmin/00_DokumenteHauptmenue/02_Klimawissen/RefNEKP/Bericht/NEKP_Wissenschaftliche_Bewertung_der_Massnahmen_der_Stellungnahmen_Februar2024.pdf)
 
+
+* [Müllverbrennung in Deutschland](https://www.nabu.de/umwelt-und-ressourcen/abfall-und-recycling/verbrennung/index.html)
+
 ### Global 2000
 
 * [Klima Bundesländer Report 2020](https://www.global2000.at/sites/global/files/Klima-Bundeslaender-Report-2020.pdf)
