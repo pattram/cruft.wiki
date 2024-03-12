@@ -18,6 +18,7 @@
 ### Wikipedia
 
 * [Müllverbrennung](https://de.wikipedia.org/wiki/M%C3%BCllverbrennung)
+* [Ökologische Aspekte der Müllverbrennung](https://de.wikipedia.org/wiki/M%C3%BCllverbrennung#.C3.96kologische_Aspekte)
 * [Müllsortieranlagen](https://de.wikipedia.org/wiki/M%C3%BCllsortieranlage)
 * [Mülltrennung](https://de.wikipedia.org/wiki/M%C3%BClltrennung)
 
