@@ -2,7 +2,7 @@
 * [Bestandsaufname](https://github.com/pattram/cruft/wiki/stocktaking)
 * [Empfehlungen des Klimarates](https://github.com/pattram/cruft/wiki/climate-council-recommendations)
 * [Fragen an die Politiker:innen](https://github.com/pattr56am/cruft/wiki/questions)
-* [Alternativen zu fossilen Energieträgern](https://github.com/pattr56am/cruft/wiki/alternatives
+* [Alternativen zu fossilen Energieträgern](https://github.com/pattr56am/cruft/wiki/alternatives)
 * [Initiativen rund um das Thema Climate Change](https://github.com/pattram/cruft/wiki/initiatives)
 * [Quellen und Materialien](https://github.com/pattram/cruft/wiki/sources-and-materials)
 * [Diskussionen](https://github.com/pattram/cruft/discussions)
