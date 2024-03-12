@@ -17,7 +17,7 @@
 
 
 ### Einschlägige wissenschaftliche Abschlussarbeiten
-* Julia Heidinger: [Heizen in Graz](https://unipub.uni-graz.at/obvugrhs/content/titleinfo/3642847/full.pdf)
+* Julia Heidinger: [Heizen in Graz](https://unipub.uni-graz.at/obvugrhs/content/titleinfo/3642847/full.pdf).
 Ein empirischer Beitrag zur Wärmewende in Graz. Masterarbeit zur Erlangung des akademischen Grades Master of Science. Graz 2019.
 
 
