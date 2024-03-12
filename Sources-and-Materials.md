@@ -15,6 +15,12 @@
 * [Klima Bundesländer Report 2020](https://www.global2000.at/sites/global/files/Klima-Bundeslaender-Report-2020.pdf)
 * [So heizen die Landeshauptstädte. Global 2000 Klimareport](https://www.global2000.at/sites/global/files/GLOBAL%202000-Klimareport_So%20heizen%20die%20Landeshauptstaedte.pdf)
 
+
+### Einschlägige wissenschaftliche Abschlussarbeiten
+Julia Heidinger: [Heizen in Graz](https://unipub.uni-graz.at/obvugrhs/content/titleinfo/3642847/full.pdf)
+Ein empirischer Beitrag zur Wärmewende in Graz. Masterarbeit zur Erlangung des akademischen Grades Master of Science. Graz 2019.
+
+
 ### Wikipedia
 
 * [Müllverbrennung](https://de.wikipedia.org/wiki/M%C3%BCllverbrennung)
