@@ -7,7 +7,7 @@ Müllverbrennung in klimarettende neue Technologien zu investieren:
 Stadtpoltiker:innen umgesetzt werden, sondern der klimarettende Umbau unseres
 Energiesystems!**
 
-## Sinnvolle Alternativen gemäß 
+## Sinnvolle Alternativen gemäß der Inititative "Emissionsfreie Nahwärme für Graz"
 
 ### Kompostwerk
 
@@ -38,6 +38,8 @@ Damit kann die Wärme in Verbindung mit großen Wärmepumpen länger genutzt wer
 Solarthermie ist besonders für jene Bezirke interessant, die derzeit keine Fernwärmeleitungen
 haben. Große Gemeinschafts-Wärmepumpen, die warmes Wasser nutzen, sind energiesparender als
 viele kleine mit hohem Stromverbrauch.
+
+Für die Wintermonate ist die Speicherung von Wärme mit großen Wasser- oder Sandspeichern möglich. Damit kann die Wärme in Verbindung mit großen Wärmepumpen ganzjährig genutzt werden. Solarthermie ist besonders für jene Bezirke interessant, die derzeit keine Fernwärmeleitungen haben. Große Gemeinschafts-Wärmepumpen, die warmes Wasser nutzen, sind energiesparender als viele kleine mit hohem Stromverbrauch.
 
 ### Geothermie aus Tiefenbohrungen in oder nahe Graz
 
