@@ -14,6 +14,7 @@ Große Gasmengen können hier für Hochtemperatur – Prozesswärme und Gasheizu
 werden.
 
 ### Nutzung von Abwärme
+
 Durch Ausschöpfung des vollen Abwärme-Potenzials des SAPPI-Werkes in Gratkorn und des
 Stahlwerkes Marienhütte in Graz für die Einspeisung in das Fernwärme- und Nahwärmenetz kann
 der Norden von Graz bzw. das Brau-Quartier (Reininghaus) versorgt werden. Weitere Industrie- und
@@ -23,3 +24,12 @@ weiter gesteigert werden (aus dem Rücklauf der Fernwärme)
 Zudem ist die Speicherung von Wärme (Solarthermie, Abwärme) mit großen Gemeinschaftswasser- oder Sandspeichern
 bereits Stand der Technik. Damit kann die Abwärme länger genutzt
 werden, die keine Emissionen mehr verursacht und sonst zur Klimaerwärmung beiträgt.
+
+### Große Solarthermie-Anlagen für die Warmwasserversorgung
+
+Mit großen Gemeinschaftsanlagen können Warmwasser-Boiler gespeist werden. Für die
+Übergangszeit ist die Speicherung von Wärme mit großen Wasser- oder Sandspeichern möglich.
+Damit kann die Wärme in Verbindung mit großen Wärmepumpen länger genutzt werden.
+Solarthermie ist besonders für jene Bezirke interessant, die derzeit keine Fernwärmeleitungen
+haben. Große Gemeinschafts-Wärmepumpen, die warmes Wasser nutzen, sind energiesparender als
+viele kleine mit hohem Stromverbrauch.
