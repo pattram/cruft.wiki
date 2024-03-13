@@ -12,3 +12,14 @@ _Methangaserzeugung_ aus _Nassmüll_ (riesige Mengen von Exkrementen der Grazer
 Bevölkerung) und Klärschlamm aus Gössendorg statt Verbrennung
 Große Gasmengen können hier für Hochtemperatur – Prozesswärme und Gasheizungen - gewonnen
 werden.
+
+### Nutzung von Abwärme
+Durch Ausschöpfung des vollen Abwärme-Potenzials des SAPPI-Werkes in Gratkorn und des
+Stahlwerkes Marienhütte in Graz für die Einspeisung in das Fernwärme- und Nahwärmenetz kann
+der Norden von Graz bzw. das Brau-Quartier (Reininghaus) versorgt werden. Weitere Industrie- und
+Gewerbebetriebe, Rechenzentren und Großwäschereien in Graz können Abwärme liefern, damit
+kann die Fernwäme-Versorgung erweitert werden. Durch Großwärmepumpen kann der Ertrag
+weiter gesteigert werden (aus dem Rücklauf der Fernwärme)
+Zudem ist die Speicherung von Wärme (Solarthermie, Abwärme) mit großen Gemeinschaftswasser- oder Sandspeichern
+bereits Stand der Technik. Damit kann die Abwärme länger genutzt
+werden, die keine Emissionen mehr verursacht und sonst zur Klimaerwärmung beiträgt.
