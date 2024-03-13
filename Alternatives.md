@@ -1,4 +1,4 @@
-# Geplante Alternativen zu fossilen Energieträgern
+# Alternativen zu fossilen Energieträgern
 
 für die Jahre 2023 bis 2029 ist es geplant 260 Millionen für die
 Müllverbrennung in klimarettende neue Technologien zu investieren:
