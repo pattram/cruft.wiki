@@ -33,3 +33,13 @@ Damit kann die Wärme in Verbindung mit großen Wärmepumpen länger genutzt wer
 Solarthermie ist besonders für jene Bezirke interessant, die derzeit keine Fernwärmeleitungen
 haben. Große Gemeinschafts-Wärmepumpen, die warmes Wasser nutzen, sind energiesparender als
 viele kleine mit hohem Stromverbrauch.
+
+### Geothermie aus Tiefenbohrungen in oder nahe Graz
+
+Ehemals heißes Thermalwasser in Tobelbad zeigt, wie schnell man im Grazer Becken auf
+Tiefenwärme stößt. Damit könnte ein großer Teil des Fernwärmenetzes in Graz gespeist werden,
+wenn mehrere Bohrungen gemacht werden. Neue Technologie mit Rohren mit geschlossenem
+Wasserkreislauf ist erdbebensicher. Die Erschließung dauert nicht länger als der Bau einer großen
+Müllverbrennungsanlage. Extrem wirtschaftliche Lösung, da brennstofffreier Betrieb!
+Neue Untersuchungen mit Ultraschall sollen möglichst rasch durchgeführt werden.
+Fürstenfeld hat bereits beschlossen, Geothermie zu nutzen, ebenso Wien.
