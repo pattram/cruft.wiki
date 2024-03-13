@@ -3,6 +3,11 @@
 für die Jahre 2023 bis 2029 ist es geplant 260 Millionen für die
 Müllverbrennung in klimarettende neue Technologien zu investieren:
 
+**Nicht gestrige Lösungen, hinter denen die stärkste Lobby steht, sollten von unseren
+Stadtpoltiker:innen umgesetzt werden, sondern der klimarettende Umbau unseres
+Energiesystems!**
+
+## Sinnvolle Alternativen gemäß 
 
 ### Kompostwerk
 
@@ -43,3 +48,10 @@ Wasserkreislauf ist erdbebensicher. Die Erschließung dauert nicht länger als d
 Müllverbrennungsanlage. Extrem wirtschaftliche Lösung, da brennstofffreier Betrieb!
 Neue Untersuchungen mit Ultraschall sollen möglichst rasch durchgeführt werden.
 Fürstenfeld hat bereits beschlossen, Geothermie zu nutzen, ebenso Wien.
+
+### Förderung für Maßnahmen zur Senkung des Wärmebedarfes
+
+Wärmedämmung der Fassaden der Gebäude. Auch einfache Maßnahmen wie Dichtungen für Fenster
+und Außentüren, Senkung der Raumtemperatur, nutzungsabhängige Beheizung von Räumen,
+Nachtabsenkung u.Ä. bringen beachtliche Einsparungen.
+
