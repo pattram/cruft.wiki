@@ -1,9 +1,8 @@
 # Alternativen zu fossilen Energieträgern
 
-für die Jahre 2023 bis 2029 ist es geplant 260 Millionen für die
-Müllverbrennung in klimarettende neue Technologien zu investieren:
+**:mega: Die Müllverbrennund wird von der Holding Graz, der Politik (zumindest in der Vergangenheit) und dem Umweltamt immer wieder als alternativlos dargestellt. Dabei gibt es wesentlich kostengünstigere Lösungen, die weder gesundheits- noch klimaschädlich sind.**
 
-**:mega: Nicht gestrige Lösungen, hinter denen die stärkste Lobby steht, sollten von unseren
+**Nicht gestrige Lösungen, hinter denen die stärkste Lobby steht, sollten von unseren
 Stadtpoltiker:innen umgesetzt werden, sondern dem klimarettende Umbau unseres
 Energiesystems sollte der Vorzug gegeben werden!**
 
