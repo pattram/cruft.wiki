@@ -1,6 +1,6 @@
 # Alternativen zu fossilen Energieträgern
 
-**:mega: Die Müllverbrennund wird von der Holding Graz, der Politik (zumindest in der Vergangenheit) und dem Umweltamt immer wieder als alternativlos dargestellt. Dabei gibt es wesentlich kostengünstigere Lösungen, die weder gesundheits- noch klimaschädlich sind.**
+**:mega: Die Müllverbrennung wird von der Holding Graz, der Politik (zumindest in der Vergangenheit) und dem Umweltamt immer wieder als alternativlos dargestellt. Dabei gibt es wesentlich kostengünstigere Lösungen, die weder gesundheits- noch klimaschädlich sind.**
 
 **Nicht gestrige Lösungen, hinter denen die stärkste Lobby steht, sollten von unseren
 Stadtpoltiker:innen umgesetzt werden, sondern dem klimarettende Umbau unseres
