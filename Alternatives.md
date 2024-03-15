@@ -53,7 +53,7 @@ Fürstenfeld hat bereits beschlossen, Geothermie zu nutzen, ebenso Wien.
 
 ### Geothermie aus [Tiefenbohrungen in Wien Aspern](https://www.aspern-seestadt.at/city-news/emissionsfreie_fernwaerme_aus_der_seestadt_die_erste_geothermie-anlage_wiens)
 
-Die Pilotanlage liefert Fernwärme für bis zu 20.000 Haushalte. In Zukunft können die Thermalwasservorkommen, die in über drei Kilometern Tiefe liegen, für emissionsfreie Fernwärme genutzt werden. Sie kostet 80 Millionen Euro, 72 Millionen davon werden von Wien Energie selbst finanziert, acht Millionen stammen aus der Umweltförderung des Bundesministeriums für Klimaschutz. 
+Eine Pilotanlage liefert bereits Fernwärme für bis zu 20.000 Haushalte. In Zukunft können die Thermalwasservorkommen, die in über drei Kilometern Tiefe liegen, für emissionsfreie Fernwärme genutzt werden. Sie kostet 80 Millionen Euro, 72 Millionen davon werden von Wien Energie selbst finanziert, acht Millionen stammen aus der Umweltförderung des Bundesministeriums für Klimaschutz. 
 
 Die Nutzung von Tiefengeothermie ist ein wichtiger Schritt zur Klimaneutralität und der Unabhängigkeit von fossiler Energie. Durch die großen Thermalwasservorkommen in Wien stellt das Heizen mit Erdwärme eine saubere und sichere Alternative zu Gas dar. 
 
