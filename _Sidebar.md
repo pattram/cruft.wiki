@@ -5,6 +5,7 @@
 * [Alternativen zu fossilen Energieträgern](https://github.com/pattram/cruft/wiki/alternatives)
 * [Quellen und Materialien](https://github.com/pattram/cruft/wiki/sources-and-materials)
 * [Initiativen rund um das Thema Climate Change](https://github.com/pattram/cruft/wiki/initiatives)
+* [Personalia](https://github.com/pattram/cruft/wiki/personalia)
 * [Diskussionen](https://github.com/pattram/cruft/discussions)
 * [Aktuelles](https://github.com/pattram/cruft/wiki/issues)
 * [Termine](https://github.com/pattram/cruft/wiki/appointments)
