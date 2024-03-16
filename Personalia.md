@@ -8,4 +8,4 @@
 
 ## Fautores a album (lat. = Unterstützer:innen der Initiative)
 
-* :family_woman_woman_girl_boy: Hier könnten auch Sie stehen!
+* :family_woman_woman_girl_boy: Hier könntest auch Du stehen!
