@@ -1,6 +1,6 @@
 # Personalia
 
-## die Inititiative aktiv tragende Menschen
+## Die Inititiative aktiv tragende Menschen
 
 * Günter Eisenhut, im (Un-)Ruhestand, Galerist und langjähriger Aktivbürger
 * Mag. jur. Melanie Stigler, im (Un-)Ruhestand, ehemals Juristin in verschiedenen NGOs und langjährige Aktivbürgerin
@@ -8,4 +8,4 @@
 
 ## Fautores a album (lat. = Unterstützer:innen der Initiative)
 
-*
+* :family_woman_woman_girl_boy: Hier könnten auch Sie stehen!
