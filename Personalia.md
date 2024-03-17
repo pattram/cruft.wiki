@@ -7,5 +7,10 @@
 * Ass.-Prof. i. R. Mag. Dr. phil. Johannes Stigler, im (Un-)Ruhestand, 15 Jahre Leiter des Zentrums für Informationsmodellierung in den Geisteswissenschaften an der Universität Graz.
 
 ## Fautores a album (lat. = Unterstützer:innen der Initiative)
+<a href = "#A">A</a> <a href = "#B">B</a> <a href = "#J">J</a>
+
+## <span id = "J">J</span>
+
+* DI(FH) Alfred Jauk, Ziviltechniker
 
 * :family_woman_woman_girl_boy: Hier könntest auch Du stehen!
