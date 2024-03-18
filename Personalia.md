@@ -7,10 +7,31 @@
 * Ass.-Prof. i. R. Mag. Dr. phil. Johannes Stigler, im (Un-)Ruhestand, 15 Jahre Leiter des Zentrums für Informationsmodellierung in den Geisteswissenschaften an der Universität Graz
 
 ## Fautores a album (lat. = Unterstützer:innen der Initiative)
-:family_woman_woman_girl_boy: Hier könntest auch Du stehen!
-<br/><br/>
 
 <a href = "#A">A</a> <a href = "#B">B</a> <a href = "#C">C</a> <a href = "#D">D</a> <a href = "#E">E</a> <a href = "#F">F</a> <a href = "#G">G</a> <a href = "#H">H</a> <a href = "#I">I</a> <a href = "#J">J</a> <a href = "#K">K</a> <a href = "#L">L</a> <a href = "#M">M</a> <a href = "#N">N</a> <a href = "#O">O</a> <a href = "#P">P</a> <a href = "#Q">Q</a> <a href = "#R">R</a> <a href = "#S">S</a> <a href = "#T">T</a> <a href = "#U">U</a> <a href = "#V">V</a> <a href = "#W">W</a> <a href = "#Z">Z</a>
+
+:family_woman_woman_girl_boy: Hier könntest auch Du stehen! Und/oder teilen sie den nachfolgenden Mailtext mit dritten Personen.
+
+
+
+***
+Liebe Freund:innen,
+
+Günter Eisenhut, Melanie und Johannes Stigler sind dabei eine Initiativgruppe zum Thema Müllverbrennung in Graz zu etablieren. Es gibt auch bereits einen Gesprächstermin mit der zuständigen Vizebürgermeistern Frau Judith Schwentner am 23. April 2024.
+
+Der Initiative geht es nicht um Querulant:innentum, es geht nicht darum jemanden etwas auszuwischen, sondern sie möchte, die zuständigen Politiker:innen mit der Initiative bei der Entscheidungsfindung auch zu etwaigen alternativen Formen von Energieträgern unterstützen. Ihr findet eine derzeit noch unveröffentlichte Seite und nähere Informationen zur Inititiative unter http://tinyurl.com/cruft25. Dort findest sich auch sinngemäß dieses Verständnis der Initiative im Teasertext der Seite.
+
+Wenn Ihr bereit wäret, auf dieser Seite unter dem Menüpunkt „Personalia“ unter „Unterstützer:innen der Liste“ aufzuscheinen, würde das die Initiative sehr freuen und es würde ihrem Anliegen mehr Kraft geben.
+
+Wen Ihr dazu bereit wäret, dann schreibt bitte unter [cruft25@gmail.com](mailto:cruft25@gmail.com) eine kurze Mail mit vollem Namen und etwaigen beruflichen Hinweisen.
+
+Mit lieben Grüßen<br/>
+<Name des/der Sender:in)
+
+***
+
+<br/><br/>
+
 
 ## <span id = "A">A</span>
 
