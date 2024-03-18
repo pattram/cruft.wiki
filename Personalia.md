@@ -19,7 +19,7 @@ Liebe Freund:innen,
 
 Günter Eisenhut, Melanie und Johannes Stigler sind dabei eine Initiativgruppe zum Thema Müllverbrennung in Graz zu etablieren. Es gibt auch bereits einen Gesprächstermin mit der zuständigen Vizebürgermeistern Frau Judith Schwentner am 23. April 2024.
 
-Der Initiative geht es nicht um Querulant:innentum, es geht nicht darum jemanden etwas auszuwischen, sondern sie möchte, die zuständigen Politiker:innen mit der Initiative bei der Entscheidungsfindung auch zu etwaigen alternativen Formen von Energieträgern unterstützen. Ihr findet eine derzeit noch unveröffentlichte Seite und nähere Informationen zur Inititiative unter http://tinyurl.com/cruft25. Dort findest sich auch sinngemäß dieses Verständnis der Initiative im Teasertext der Seite.
+Der Initiative geht es nicht um Querulant:innentum, es geht auch nicht darum jemanden etwas auszuwischen, sondern sie möchte, die zuständigen Politiker:innen mit der Initiative bei der Entscheidungsfindung auch zu etwaigen alternativen Formen von Energieträgern unterstützen. Ihr findet eine derzeit noch unveröffentlichte Seite und nähere Informationen zur Inititiative unter http://tinyurl.com/cruft25. Dort findest sich auch sinngemäß dieses Verständnis der Initiative im Teasertext der Seite.
 
 Wenn Ihr bereit wäret, auf dieser Seite unter dem Menüpunkt „Personalia“ unter „Unterstützer:innen der Liste“ aufzuscheinen, würde das die Initiative sehr freuen und es würde ihrem Anliegen mehr Kraft geben.
 
