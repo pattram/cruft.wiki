@@ -71,6 +71,10 @@ Mit lieben Grüßen<br/>
 
 ## <span id = "S">S</span>
 
+*  Univ.-Prof. Dr. Wolfgang Spickermann, Institut für Antike, Fachbereich Alte Geschichte und Epigraphik 
+
+FB Alte Geschichte und Epigraphik
+
 ## <span id = "T">T</span>
 
 ## <span id = "U">U</span>
