@@ -55,6 +55,8 @@ Mit lieben Grüßen<br/>
 
 ## <span id = "K">K</span>
 
+* Mag. Dr. phil. Helmut Klug, Universitätsbiliothek Graz
+
 ## <span id = "L">L</span>
 
 ## <span id = "M">M</span>
