@@ -3,7 +3,7 @@
 ## Die Inititiative aktiv tragende Menschen
 
 * Günter Eisenhut, im (Un-)Ruhestand, Galerist, langjähriger Mitarbeiter der ARGE Luft Lärm und Aktivbürger 
-* Mag. jur. Melanie Stigler, im (Un-)Ruhestand, ehemals Juristin in verschiedenen NGOs und langjährige Aktivbürgerin
+* Mag.<sup>a</sup> jur. Melanie Stigler, im (Un-)Ruhestand, ehemals Juristin in verschiedenen NGOs und langjährige Aktivbürgerin
 * Ass.-Prof. i. R. Mag. Dr. phil. Johannes Stigler, im (Un-)Ruhestand, 15 Jahre Leiter des Zentrums für Informationsmodellierung in den Geisteswissenschaften an der Universität Graz
 
 ## Fautores a album (lat. = Unterstützer:innen der Initiative)
@@ -55,7 +55,7 @@ Mit lieben Grüßen<br/>
 
 ## <span id = "J">J</span>
 
-* DI(FH) Alfred Jauk, Ziviltechniker
+* DI (FH) Alfred Jauk, Ziviltechniker
 
 ## <span id = "K">K</span>
 
@@ -81,7 +81,7 @@ Mit lieben Grüßen<br/>
 
 ## <span id = "T">T</span>
 
-* FH-Prof. Dipl. Erika Thümmel, FH Joanneum, Institut für Design und Kommunikation
+* FH-Prof.<sup>in</sup> Dipl. Erika Thümmel, FH Joanneum, Institut für Design und Kommunikation
 
 ## <span id = "U">U</span>
 
