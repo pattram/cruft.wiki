@@ -55,7 +55,7 @@ Mit lieben Grüßen<br/>
 
 ## <span id = "J">J</span>
 
-* DI (FH) Alfred Jauk, Ziviltechniker
+* Dipl.-Ing. (FH) Alfred Jauk, Ziviltechniker
 
 ## <span id = "K">K</span>
 
