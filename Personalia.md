@@ -33,6 +33,8 @@ Mit lieben Grüßen<br/>
 
 ## <span id = "A">A</span>
 
+* Mag. jur. Jürgen Amstler, Jurist
+
 ## <span id = "B">C</span>
 
 ## <span id = "C">C</span>
@@ -42,6 +44,8 @@ Mit lieben Grüßen<br/>
 ## <span id = "E">E</span>
 
 ## <span id = "F">F</span>
+
+* Mag.^a (FH) Carina Fiala, Marketing und Grafik Design
 
 ## <span id = "G">G</span>
 
