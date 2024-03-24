@@ -77,6 +77,8 @@ Mit lieben Grüßen<br/>
 
 ## <span id = "T">T</span>
 
+* FH-Prof. Dipl. Erika Thümmel, FH Joanneum, Institut für Design und Kommunikation
+
 ## <span id = "U">U</span>
 
 ## <span id = "V">V</span>
