@@ -45,7 +45,7 @@ Mit lieben Grüßen<br/>
 
 ## <span id = "F">F</span>
 
-* Mag.^a (FH) Carina Fiala, Marketing und Grafik Design
+* Mag.<sup>a</sup> (FH) Carina Fiala, Marketing und Grafik Design
 
 ## <span id = "G">G</span>
 
