@@ -91,4 +91,6 @@ Mit lieben Grüßen<br/>
 
 ## <span id = "W">W</span>
 
+* Dipl.-Ing. Gottfried Weißmann, ARGE Luft Lärm
+
 ## <span id = "Z">Z</span>
