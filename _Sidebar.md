@@ -8,4 +8,5 @@
 * [Personalia](https://github.com/pattram/cruft/wiki/personalia)
 * [Diskussionen](https://github.com/pattram/cruft/discussions)
 * [Aktuelles](https://github.com/pattram/cruft/wiki/issues)
+* [Plakatentwürfe](https://github.com/pattram/cruft/wiki/placards)
 * [Termine](https://github.com/pattram/cruft/wiki/appointments)
