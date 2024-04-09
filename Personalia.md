@@ -45,7 +45,7 @@ Mit lieben Grüßen<br/>
 
 ## <span id = "F">F</span>
 
-* Dipl.-Ing. Walter Felber
+* Dipl.-Ing. Walter Felber, Künstler, Umwelttechniker, Raumplaner, Experte in Sachen Müllverwertung
 
 * Mag.<sup>a</sup> (FH) Carina Fiala, Marketing und Grafik Design
 
