@@ -23,5 +23,5 @@
 <br/>
 [1]
 <br>
-<img src="https://github.com/pattram/cruft/blob/main/images/plakatentwurf_4.jpg" width="450" height="450" border="10"/> 
+<img src="https://github.com/pattram/cruft/blob/main/images/plakatentwurf_4.jpg" width="450" border="10"/> 
 <br/><br/>
