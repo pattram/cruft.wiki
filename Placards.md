@@ -5,7 +5,7 @@
 <br/>
 [1]
 <br>
-<img src="https://github.com/pattram/cruft/blob/main/images/plakatentwurf_1.jpg" width="450" border="10" /> 
+<img src="https://github.com/pattram/cruft/blob/main/images/plakatentwurf_1.jpg" width="450" border="30" /> 
 <br/><br/>
 
 [2]
