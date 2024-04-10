@@ -1,6 +1,6 @@
 # Plakatentwürfe
 
-### Von Josef Fürpass
+### (c) 2024 Josef Fürpass
 
 <br/>
 [1]
@@ -18,7 +18,7 @@
 <img src="https://github.com/pattram/cruft/blob/main/images/plakatentwurf_3.jpg" width="450" border="10"/> 
 <br/><br/>
 
-### Von Günther Eisenhut
+### (c) 2024 Günther Eisenhut
 
 <br/>
 [1]
