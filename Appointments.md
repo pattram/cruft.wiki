@@ -11,6 +11,6 @@
   </tr>
   <tr>
     <td>23.4</td>
-    <td>Gespräch mit mit Vizebürgermeistern Judith Schwenter</td>
+    <td>Gespräch mit Vizebürgermeistern Judith Schwenter</td>
   </tr>
 </table>
