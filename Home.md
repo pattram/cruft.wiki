@@ -1,4 +1,4 @@
-# Initiativgruppe zur Müllverbrennung in Graz 
+# Initiative emissionsfreie Fernwärme für Graz
 
 <br/>
 <img src="https://github.com/pattram/cruft/blob/main/images/trash.jpg" width="200" height="200" /> 
