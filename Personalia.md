@@ -17,7 +17,9 @@
 ***
 Liebe Freund:innen,
 
-Günter Eisenhut, Melanie und Johannes Stigler sind dabei eine Initiativgruppe zum Thema "Emissionsfrei Fernwärme für Graz" zu etablieren. Ziel dieser Initiative ist systematische Versammlung von Expert:innenwissen und Bürger:innenanliegen zur Unterstützung der politisch Verantwortlichen bei der Entscheidungsfindung zum Thema Energieversorgung und Müllverbrennung in Graz. Der Initiative geht es es vor allem auch darum, in diese Diskussion sinnvolle Alternativen einzubringen, wie etwa die Energieversorgung mittels Geothermie oder die Müllvergärung anstelle der Müllverbrennung, die in der Lage ist viele Bestandteile des Restmülls in Wiederverwertungskreisläufe einzubringen.
+Günter Eisenhut, Melanie und Johannes Stigler sind dabei eine Initiativgruppe zum Thema "Emissionsfrei Fernwärme für Graz" zu etablieren. Ziel dieser Initiative ist systematische Versammlung von Expert:innenwissen und Bürger:innenanliegen zur Unterstützung der politisch Verantwortlichen bei der Entscheidungsfindung zum Thema Energieversorgung und Müllverbrennung in Graz. 
+
+Der Initiative geht es es vor allem auch darum, in diese Diskussion sinnvolle Alternativen einzubringen, wie etwa die Energieversorgung mittels Geothermie oder die Müllvergärung anstelle der Müllverbrennung, die in der Lage wäre, viele Bestandteile des Restmülls in Wiederverwertungskreisläufe rückzuführen.
 
 Der Initiative geht es also nicht um Querulant:innentum, es geht auch nicht darum jemanden etwas auszuwischen, sondern sie möchte, die zuständigen Politiker:innen mit ihrer Initiative bei der Entscheidungsfindung auch zu etwaigen alternativen Formen von Energieträgern unterstützen. Ihr findet eine derzeit noch unveröffentlichte Seite und nähere Informationen zur Initiative unter http://tinyurl.com/cruft25. Dort findest sich auch sinngemäß dieses Verständnis der Initiative im Teasertext der Seite.
 
