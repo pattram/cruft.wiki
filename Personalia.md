@@ -26,7 +26,7 @@ Der Initiative geht es also nicht um Querulant:innentum, es geht auch nicht daru
 Wenn Ihr bereit wäret, auf dieser Seite unter dem Menüpunkt „Personalia“ unter „Unterstützer:innen der Liste“ aufzuscheinen, würde das die Initiative sehr freuen und es würde unserem Anliegen mehr Kraft geben. Dazu schreibt bitte unter [cruft25@gmail.com](mailto:cruft25@gmail.com) eine kurze Mail mit vollem Namen und etwaigen beruflichen Hinweisen. Auch etwaige akademische oder berufsbezogene Titel sollten nicht fehlen. Wir sind leider in Österreich ;) :D !
 
 Mit lieben Grüßen<br/>
-<Name des/der Sender:in)
+<Name des/der Sender:in>
 
 ***
 
