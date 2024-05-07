@@ -7,6 +7,6 @@ Auch bei Müllverbrennungsanlage in Graz wird propagiert, diese würde 15.000 To
 
 Der Beitrag der Klärschlammverbrennung in Gössendorf zur Fernwärme in Graz mit 3 MW wäre lächerlich gering. Die Großwärmepumpe soll 7 MW erbringen, obwohl sie nur einen Teil des Abwasserstromes nutzt – ohne Abgase und Schlacken. Daran sieht man, dass die Behauptungen, es ginge um den Ersatz von russischem Gas für die Fernwärme nur Nebelgranaten sind. Ebenso wie die angeblich so dringende Produktion von Phosphor, die irgendwann in Wien erfolgen soll. Phosphor hat man auch jetzt durch Verrottung im Kompost.
 
-Anbei eine [Studie des Bund Naturschutz Bayern](https://github.com/pattram/cruft/blob/main/sludge.pdf)betreffend die Technologien zur Phosphorgewinnung, der sie interessieren könnte. Nicht enthalten ist darin die Vergärung mit Methan- und Kompostgewinnung, die auch eine bessere Lösung wäre.
+Anbei eine [Studie des Bund Naturschutz Bayern](https://github.com/pattram/cruft/blob/main/sludge.pdf) betreffend die Technologien zur Phosphorgewinnung, der sie interessieren könnte. Nicht enthalten ist darin die Vergärung mit Methan- und Kompostgewinnung, die auch eine bessere Lösung wäre.
 
 Wenn die Projektwerber wirklich etwas für Gössendorf tun wollen würden, würden sie die Technologie mit der geringsten Gesundheits- und Klimabelastung wählen. Alles andere sind Lügen.
