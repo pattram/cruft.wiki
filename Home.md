@@ -8,8 +8,8 @@
 
 <br/><br/>
 
-> **:mega: Ziel dieser Initiative ist Versammlung von Expert:innenwissen und Bürger:innenanliegen zur Unterstützung der politisch Verantwortlichen bei der Entscheidungsfindung zum Thema Energieversorgung und Müllverbrennung in Graz.**
-<br/><br/>Zusätzlich finden Sie auf dieser Seite Aktuelles und Termine, Links und Publikationen sowie Diskussionsmöglichkeiten rund um dazu einschlägige Themen.
+> **:mega: Ziel dieser Initiative ist Versammlung von Expert:innenwissen und Bürger:innenanliegen zur <br/>Unterstützung der politisch Verantwortlichen bei der Entscheidungsfindung zum Thema Energieversorgung<br/>und Müllverbrennung in Graz.**
+<br/><br/>Zusätzlich finden Sie auf dieser Seite Aktuelles und Termine, Links und Publikationen sowie<br/>Diskussionsmöglichkeiten rund um dazu einschlägige Themen.
 
 
 
