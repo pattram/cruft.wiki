@@ -5,7 +5,6 @@
 <img src="https://github.com/pattram/cruft/blob/main/images/trash_2.jpg" width="200" height="200" /> 
 <img src="https://github.com/pattram/cruft/blob/main/images/trash_3.jpg" width="200" height="200" /> 
 <img src="https://github.com/pattram/cruft/blob/main/images/trash_4.jpg" width="200" height="200" /> 
-<img src="https://github.com/pattram/cruft/blob/main/images/trash_1.jpg" width="200" height="200" /> 
 
 <br/><br/>
 
