@@ -4,6 +4,7 @@
 * [Fragen an die Politiker:innen](https://github.com/pattram/cruft/wiki/questions)
 * [Positionierung der Initiative zum Thema Klärschlammverbrennung](https://github.com/pattram/cruft/wiki/sludge)
 * [Alternativen zu fossilen Energieträgern](https://github.com/pattram/cruft/wiki/alternatives)
+* [Argumente gegen ein thermische Müllentsorgung auf einen Blick](https://github.com/pattram/cruft/wiki/thermal-waste-disposal)
 * [Quellen und Materialien](https://github.com/pattram/cruft/wiki/sources-and-materials)
 * [Initiativen rund um das Thema Climate Change](https://github.com/pattram/cruft/wiki/initiatives)
 * [Personalia](https://github.com/pattram/cruft/wiki/personalia)
