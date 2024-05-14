@@ -19,12 +19,6 @@
 <br/><br/>
 
 
-<br/>
-Poster zum Thema Müllverbrennung versus Müllvergärung
-<br>
-<img src="https://github.com/pattram/cruft/blob/main/images/plakatentwurf_5.jpg" width="500" /> 
-<br/><br/>
-
 ### Günther Eisenhut, &copy; 2024 
 
 <br/>
