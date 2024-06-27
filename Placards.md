@@ -15,7 +15,7 @@
 
 [3]
 <br>
-<img src="https://github.com/pattram/cruft/blob/main/images/plakatentwurf_3.jpg" width="460"/> 
+<img src="https://github.com/pattram/cruft/blob/main/images/plakatentwurf_3.jpg" width="450"/> 
 <br/><br/>
 
 
@@ -32,4 +32,4 @@
 <br/>
 <br>
 
-<img src="https://github.com/pattram/cruft/blob/main/images/plakatentwurf_5.jpg" width="450" /> 
+<img src="https://github.com/pattram/cruft/blob/main/images/plakatentwurf_5.jpg" width="460" /> 
