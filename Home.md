@@ -8,6 +8,6 @@
 <br/>
 
 > **:mega: Ziel dieser Initiative ist Versammlung von Expert:innenwissen und Bürger:innenanliegen zur <br/>Unterstützung der politisch Verantwortlichen bei der Entscheidungsfindung zum Thema Energieversorgung<br/>und Müllverbrennung in Graz.**
-<br/><br/>Zusätzlich finden Sie auf dieser Seite Aktuelles und Termine, Links und Publikationen sowie<br/>Diskussionsmöglichkeiten rund um dazu einschlägige Themen. <br/><br/> [Argumente gegen ein thermische Müllentsorgung auf einen Blick](https://github.com/pattram/cruft/wiki/thermal-waste-disposal)
+<br/><br/>Zusätzlich finden Sie auf dieser Seite Aktuelles und Termine, Links und Publikationen sowie<br/>Diskussionsmöglichkeiten rund um dazu einschlägige Themen. <br/><br/> [Argumente gegen ein thermische Müll- und Klärschlammentsorgung auf einen Blick](https://github.com/pattram/cruft/wiki/thermal-waste-disposal)
 
 
