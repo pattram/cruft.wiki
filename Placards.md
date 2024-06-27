@@ -25,3 +25,11 @@
 <br>
 <img src="https://github.com/pattram/cruft/blob/main/images/plakatentwurf_4.jpg" width="450"/> 
 <br/><br/>
+
+
+### Johannes Stigler, &copy; 2024 
+
+<br/>
+<br>
+
+<img src="https://github.com/pattram/cruft/blob/main/images/plakatentwurf_5.jpg" width="450" /> 
