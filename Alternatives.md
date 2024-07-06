@@ -12,6 +12,8 @@ Energiesystems sollte der Vorzug gegeben werden!**
 
 ### Zero Waste Müllverwertung statt Müllentsorgung
 
+[Ein Kreislauf zur Müllentsorgung](https://github.com/pattram/cruft/blob/main/cycle.pdf)
+
 ### Kompostwerk
 
 Erzeugung von Kompost aus Biomüll, der derzeit zu 90% getrocknet und
