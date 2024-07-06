@@ -2,7 +2,7 @@
 * [Bestandsaufname](https://github.com/pattram/cruft/wiki/stocktaking)
 * [Fragen an die Politiker:innen](https://github.com/pattram/cruft/wiki/questions)
 * [Positionierung der Initiative zum Thema Klärschlammverbrennung](https://github.com/pattram/cruft/wiki/sludge)
-* [Alternativen zu fossilen Energieträgern](https://github.com/pattram/cruft/wiki/alternatives)
+* [Alternativen](https://github.com/pattram/cruft/wiki/alternatives)
 * [Argumente gegen ein thermische Müllentsorgung auf einen Blick](https://github.com/pattram/cruft/wiki/thermal-waste-disposal)
 * [Empfehlungen des Klimarates](https://github.com/pattram/cruft/wiki/climate-council-recommendations)
 * [Quellen und Materialien](https://github.com/pattram/cruft/wiki/sources-and-materials)
