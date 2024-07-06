@@ -1,4 +1,4 @@
-# Alternativen zu fossilen Energieträgern
+# Alternativen zur thermischen Müllentsorgung und zu fossilen Energieträgern
 
 **:mega: Die Müllverbrennung wird von der Holding Graz, der Politik (zumindest in der Vergangenheit) und dem Umweltamt immer wieder als alternativlos dargestellt. Dabei gibt es wesentlich kostengünstigere Lösungen, die weder gesundheits- noch klimaschädlich sind.**
 
@@ -6,7 +6,11 @@
 Stadtpoltiker:innen umgesetzt werden, sondern dem klimarettende Umbau unseres
 Energiesystems sollte der Vorzug gegeben werden!**
 
+
+
 ## Sinnvolle Alternativen gemäß der Inititative "Emissionsfreie Nahwärme für Graz"
+
+### Zero Waste Müllverwertung statt Müllentsorgung
 
 ### Kompostwerk
 
