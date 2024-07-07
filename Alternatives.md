@@ -12,7 +12,7 @@ Energiesystems sollte der Vorzug gegeben werden!**
 
 ### Zero Waste Müllverwertung statt Müllentsorgung
 
-[Ein Kreislauf zur Müllentsorgung](https://github.com/pattram/cruft/blob/main/images/cycle.jpg)
+<img src="https://github.com/pattram/recital/blob/main/images/cycle.jpg" height = "400"/>
 
 ### Kompostwerk
 
