@@ -10,9 +10,9 @@ Energiesystems sollte der Vorzug gegeben werden!**
 
 ## Sinnvolle Alternativen gemäß der Inititative "Emissionsfreie Nahwärme für Graz"
 
-### Zero Waste Müllverwertung statt Müllentsorgung
+### Endlich im Kreislauf Denken und Handeln : Zero Waste : Müllverwertung statt Müllentsorgung
 
-<img src="https://github.com/pattram/recital/blob/main/images/cycle.jpg" height = "400"/>
+<img src="https://github.com/pattram/cruft/blob/main/images/cycle.jpg" height = "650"/>
 
 ### Kompostwerk
 
