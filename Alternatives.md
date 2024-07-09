@@ -1,4 +1,4 @@
-# Alternativen zur thermischen Müllentsorgung und Energiegewinnung
+# Alternativen zur fossilen Energiegewinnung
 
 **:mega: Die Müllverbrennung wird von der Holding Graz, der Politik (zumindest in der Vergangenheit) und dem Umweltamt immer wieder als alternativlos dargestellt. Dabei gibt es wesentlich kostengünstigere Lösungen, die weder gesundheits- noch klimaschädlich sind.**
 
