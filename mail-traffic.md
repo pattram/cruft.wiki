@@ -9,7 +9,7 @@ Sehr geehrte Frau Bürgermeisterin Elke Kahr,
 #### Müllverbrennung macht uns alle krank! 
 
 "Müll sind Rohstoffe am falschen Ort" <br/>
-(Roland Pomberger, Leiter des Institutes für Abfallwirtschaft und Abfallverwertungstechnik, Montanuniversität Leoben)
+_(Roland Pomberger, Leiter des Institutes für Abfallwirtschaft und Abfallverwertungstechnik, Montanuniversität Leoben)_
 
 Die Verantwortlichen in der Stadt Graz planen bei einem Restmüllaufkommen von jährlich 57.000 Tonnen für Graz und Graz Umgebung eine Anlage zur Müllverbrennung für 110.000 Jahrestonnen zu errichten und diesen Müll im ohnehin belasteten Stadtgebiet von Graz zu verbrennen. Die dabei entstehenden klima- und gesundheitsschädlichen Emissionen atmen wir alle ein, die in dieser Stadt wohnen.
 220 Millionen Euro soll das der Grazer Bevölkerung an Investitionen kosten, die die Holding Graz schon jetzt von Ihren Fernwärmekunde:innen durch erhöhte Energiepreis einkassiert. 
