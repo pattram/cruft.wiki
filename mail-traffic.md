@@ -43,7 +43,7 @@ Woher kommen eigentlich die auf den Betrag von 110.000 jato fehlenden 53.000 jat
 
 Liebe Leonore Gewessler,
 
-ich darf mich zu zunächst für das konstruktive Gespräch beim Climate Festival bei ihnen bedanken ...
+ich darf mich zu zunächst für das konstruktive Gespräch beim Climate Festival bei Ihnen bedanken ...
 
 Wie ich festgestellt habe, sehen Sie das Restmüllproblem ganz ähnlich wie wir. Der einzige Unterschied besteht vielleicht darin, dass unsere Expert:innen Wege kennen, die es möglich machen fast 100% der Restmülls einer Wiederverwertung zuzuführen (siehe https://tinyurl.com/cruft25). Für diese Wege gibt es auch schon industriell und kommerziell verfügbare Müllkreisläufe, die teilweise auch in Österreich schon angeboten werden und zum Einsatz kommen (z.B. Pöttinger Entsorgungstechnik, Grieskirchen u.a.). Restmüllverbrennung zu Fernwärmezwecken ist schon deswegen auch völlig uninteressant, weil, wenn endlich die EU Einweggebindeverordnung kommt und das Plastik aus dem Restmüll verschwindet, dieser gar keinen entsprechenden Heizwert mehr hat, der eine Verwendung des Restmülls für Heizungszwecke auch nur irgendwie sinnvoll erscheinen lassen würde. Und dann wird ein um 250 Mill. Euro gebautes „Energiewerk“ – das bisher teuerste Projekt der neuen Grazer Stadtregierung - zur völlig unnötigen Industrieruine.
 
