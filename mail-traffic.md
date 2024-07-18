@@ -1,4 +1,4 @@
-# Auszüge aus dem Mailverkehr der Initiative mit Politiker:innen
+# Auszüge aus dem Mailverkehr der Initiative mit Politiker:innen und deren Mitarbeiter:innen
 
 ### 31. Mai 2014
 
@@ -22,9 +22,24 @@ Fertige, industrielle und arbeitsplatzschaffende Gesamtlösungen für einen solc
 Weitere Informationen zum Thema finden sich unter https://tinyurl.com/cruft25
 
 ...
+### 12. Juni 2024
+
+
+Sehr geehrter Herr DI Dr. Werner Prutsch,
+
+_(erging in CC auch an Miriam Herlicska, Andreas Kinsky, Werner Murgg, Lambert Schönleitner)_
+
+erlauben Sie mir ein paar Bemerkungen zur heutigen Diskussionsveranstaltung im Volkshaus: (a) Elaborierte Diskussionskultur war das keine, was Sie da an den Tag gelegt haben. Es zeigt mir eher, auf welch dünnem Eis Ihrer Argumentation zur Müllverbrennung steht. Und (b) Sie nehmen offensichtlich selbst nicht ernst, was Sie sagen: Es ist 5 nach 12 sagen Sie, und dann sind Sie offensichtlich dafür mitverantwortlich, dass die Stadt Graz anstatt eines Systems zur Müllverwertung am Beginn des 21. Jahrhunderts ein CO2-emittierendes System zur Müllentsorgung einführt. Das, wenn es vor 40 Jahren installiert worden wäre, modern gewesen wäre. Karl Steininger sagt dazu, "wenn Müllverbrennung dann nur mit CO2-Abscheidung" - dann ist die Müllverbrennung nicht mehr gewinnbringend. bzw. kostendeckend, wie wir beide wissen -  und Roland Plomberger, "Müll sind Rohstoffe am falschen Ort".
+
+Und Sie bzw. die Stadt Graz tun das, obwohl Sie Walter Felber, seinen Ansatz und seine Arbeit kennen. Und es mittlerweile fertige industrielle Lösungen für solche Müllkreisläufe gibt. Wie ein Besuch auf der IFAT in München vor Kurzem deutlich gemacht hat. Kreisläufe die über 90% Prozent des Restmülls einer Wiederverwertung zuführen könnten. Das ist einfach unverantwortlich und offenbar nur irgendwelchen Kapitalinteressen geschuldet. Was ich dabei nicht verstehe, dass dabei sogar eine grüne VZ Bürgermeisterin mitspielt. Einfach unverständlich.
+
+Woher kommen eigentlich die auf den Betrag von 110.000 jato fehlenden 53.000 jato Restmüll, die Sie verbrennen wollen? Nachdem der Restmüll von Graz und Graz Umgebung sich derzeit auf 57.000 jato beläuft. Was wird verheizt werden, wenn die EU-Einweggebinde-Regelung kommt, und im Restmüll kein Plastik mehr vorhanden ist? Und damit der Brennwert des Restmülls unter ein wirtschaftlich sinnvolles Maß fällt. Was an CO2-Ausstoß verursacht die Verbrennung? Ich würde vermuten, dass die CO2-Bilanz einer solchen Lösung im Verhältnis zum Status Quo negativ ist. Wo hin werden die stofflich unverwertbare Aschen und MVA-Schlacken (rund 30.000 jato) verbracht, die die Verbrennung jährlich erzeugt? Auch der Nachweis, dass dabei keine gesundheitsschädlichen Emissionen erzeugt werden, der muss erst erbracht werden.  Eine Reihe von Fragen auf die ich noch von niemandem eine kompetente Antwort gehört habe. Vielleicht können ja SIe mir diese Fragen beantworten? Ich wäre Ihnen sehr verbunden.
+
+...
+
+
 
 ### 2. Juli 2024
-
 
 Liebe Leonore Gewessler,
 
@@ -40,7 +55,7 @@ Insgesamt eröffnen diese alternativen Wege im Umgang mit unseren Abfällen Mög
 
 ...
 
-### 2. Juli 2024
+### 10. Juli 2024
 
 Sehr geehrter Herr Mag. Herzog,
 
@@ -58,7 +73,7 @@ Wir ersuchen nochmals alle politisch Verantwortlichen hier in einen Nachdenkproz
 
 ...
 
-### 2. Juli 2024
+### 10. Juli 2024
 
 Sehr geehrter Herr Mag. Herzog, 
 
