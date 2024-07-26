@@ -12,6 +12,6 @@
 
 ### Neuigkeiten
 
-> [Wärmewende in Berlin: 100% erneuerbar und sozialverträglich](https://www.bund-berlin.de/service/publikationen/detail/publication/waermewende-in-berlin-100-erneuerbar-und-sozialvertraeglich/) <br/><br/>
+> [Wärmewende in Berlin: 100% erneuerbar und sozialverträglich](https://www.bund-berlin.de/service/publikationen/detail/publication/waermewende-in-berlin-100-erneuerbar-und-sozialvertraeglich/) <br/>
 
 > [Müllverwertung anstatt Müllverbrennung](https://github.com/pattram/cruft/wiki/waste_recycling)
