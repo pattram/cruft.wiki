@@ -5,6 +5,8 @@
 
 ### Allgemeines
 
+* [Wärmewende in Berlin: 100% erneuerbar und sozialverträglich](https://www.bund-berlin.de/service/publikationen/detail/publication/waermewende-in-berlin-100-erneuerbar-und-sozialvertraeglich/)
+
 * [Nationaler Energie- und Klimaplan (NEKP) für Österreich](https://ccca.ac.at/fileadmin/00_DokumenteHauptmenue/02_Klimawissen/RefNEKP/Bericht/NEKP_Wissenschaftliche_Bewertung_der_Massnahmen_der_Stellungnahmen_Februar2024.pdf)
 
 
