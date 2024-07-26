@@ -10,6 +10,6 @@
 > **:mega: Ziel dieser Initiative ist Versammlung von Expert:innenwissen und Bürger:innenanliegen zur <br/>Unterstützung der politisch Verantwortlichen bei der Entscheidungsfindung zum Thema Energieversorgung<br/>und Müllverbrennung in Graz.**
 <br/><br/>Zusätzlich finden Sie auf dieser Seite Aktuelles und Termine, Links und Publikationen sowie<br/>Diskussionsmöglichkeiten rund um dazu einschlägige Themen. <br/><br/> [Argumente gegen ein thermische Müll- und Klärschlammentsorgung auf einen Blick](https://github.com/pattram/cruft/wiki/thermal-waste-disposal)
 
- ### Neuigkeiten
+### Neuigkeiten
 
-> **:mega: [Wärmewende in Berlin: 100% erneuerbar und sozialverträglich](https://www.bund-berlin.de/service/publikationen/detail/publication/waermewende-in-berlin-100-erneuerbar-und-sozialvertraeglich/)
+> **:mega: [Wärmewende in Berlin: 100% erneuerbar und sozialverträglich](https://www.bund-berlin.de/service/publikationen/detail/publication/waermewende-in-berlin-100-erneuerbar-und-sozialvertraeglich/) <br/><br/>
