@@ -3,7 +3,7 @@
 * [Fragen an die Politiker:innen](https://github.com/pattram/cruft/wiki/questions)
 * [Positionierung der Initiative zum Thema Klärschlammverbrennung](https://github.com/pattram/cruft/wiki/sludge)
 * [Alternativen zur fossilen Energiegewinnung](https://github.com/pattram/cruft/wiki/alternatives)
-* [Müllverwertung anstatt Müllverbrennung](https://github.com/pattram/cruft/wiki/waste_recycling)
+* [Endlich im Kreislauf denken](https://github.com/pattram/cruft/wiki/waste_recycling)
 * [Argumente gegen ein thermische Müllentsorgung auf einen Blick](https://github.com/pattram/cruft/wiki/thermal-waste-disposal)
 * [Empfehlungen des Klimarates](https://github.com/pattram/cruft/wiki/climate-council-recommendations)
 * [Mailverkehr der Initiative mit Politiker:innen](https://github.com/pattram/cruft/wiki/mail-traffic)
