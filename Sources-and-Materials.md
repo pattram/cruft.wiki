@@ -5,6 +5,9 @@
 
 ### Allgemeines
 
+
+* [Phytomining: Wie man mit Pflanzen Metalle aus dem Boden schürft](https://futurezone.at/science/phytomining-schuerfen-pflanzen-metall-nickel-entfernen-co2-boden-albanien-metalplant-boku-forschung/402932005)
+
 * [Wärmewende in Berlin: 100% erneuerbar und sozialverträglich](https://www.bund-berlin.de/service/publikationen/detail/publication/waermewende-in-berlin-100-erneuerbar-und-sozialvertraeglich/)
 
 * [Umweltbundesamt: Abfallströme zur Verbrennung](https://www.umweltbundesamt.at/abfall/abfallbehandlung/abfallstroeme-zur-verbrennung)
