@@ -18,6 +18,10 @@
 
 * [Müllverbrennung ist kein Klimaschutz](https://www.ressourcenwende.net/blog/muellverbrennung-ist-kein-klimaschutz/)
 
+* [Unvermeidbare Emissionen aus der Abfallbehandlung
+– Optionen auf dem Weg zur Klimaneutralität](https://epub.wupperinst.org/frontdoor/deliver/index/docId/8028/file/8028_Arnold.pdf)
+
+
 
 ### Global 2000
 
