@@ -24,7 +24,6 @@ für die anfallenden CO2-Zertifikate kommen. Dadurch würde 40 Jahre lang kein
 Interesse an fortschrittlichen Formen des Recyclings bestehen. Statt die knappen
 natürlichen Ressourcen optimal zu nutzen, würde möglichst viel verbrannt werden. Und
 die jetzt schon sehr hohen Fernwärmepreise würden unkontrollierbar weiter steigen.
-
 <br/><br/>
 Das geplante Energiewerk in Graz ist eine Energiewende in die falsche Richtung, in die
 fossile Vergangenheit statt in die emissionsfreie Zukunft. Riesige Mengen von Plastik
@@ -50,8 +49,8 @@ falschen Ort“, wie einschlägige Expert:innen formulieren.
 <br/><br/>
 Unterstützungsunterschriftenlisten für die Bürgerinitiative sind unter cruft25@gmail.com zu erhalten.<br/>
 
-
-<br/><br/>Auf dieser Seite finden Sie zum Thema der Bürgerinitiative Aktuelles, Termine, Links und Publikationen sowie<br/>Diskussionsmöglichkeiten rund um dazu einschlägige Themen. <br/><br/> 
+<br/><br/>
+Weiters finden Sie auf dieser Seite zum Thema der Bürgerinitiative Links und Publikationen, sowie Termine und Diskussionsmöglichkeiten rund um dazu einschlägige Themen. <br/><br/> 
 
 ### Neuigkeiten
 
