@@ -1,5 +1,4 @@
 * [Home](https://github.com/pattram/cruft/wiki)
-<!-- * [Bestandsaufname](https://github.com/pattram/cruft/wiki/stocktaking) -->
 * [Fragen an die Politiker:innen](https://github.com/pattram/cruft/wiki/questions)
 * [Positionierung der Initiative zum Thema Klärschlammverbrennung](https://github.com/pattram/cruft/wiki/sludge)
 * [Alternativen zur fossilen Energiegewinnung](https://github.com/pattram/cruft/wiki/alternatives)
