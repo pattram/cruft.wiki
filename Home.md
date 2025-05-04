@@ -1,13 +1,3 @@
-# Initiative emissionsfreie Fernwärme für Graz
-
-<!-- img src="https://github.com/pattram/cruft/blob/main/images/trash_6.jpg" width="200" height="200" /> 
-<img src="https://github.com/pattram/cruft/blob/main/images/trash_2.jpg" width="200" height="200" /> 
-<img src="https://github.com/pattram/cruft/blob/main/images/trash_3.jpg" width="200" height="200" /> 
-<img src="https://github.com/pattram/cruft/blob/main/images/trash_4.jpg" width="200" height="200" / --> 
-
-<br/>
-
-
 # Bürgerinitiative für eine klima- und gesundheitsschonende Fernwärmeversorgung für Graz
 
 <img src="https://github.com/pattram/cruft/blob/main/poster.jpg" width="600" /> 
@@ -56,11 +46,11 @@ einer Wiederverwertung zugeführt werden können. „Restmüll sind Rohstoffe am
 falschen Ort“, wie einschlägige Expert:innen formulieren.
 
 <br/><br/>
-Unterschriftenlisten für die Bürgerinitiative sind unter cruft25@gmail.com zu erhalten.
+Unterschriftenlisten für die Bürgerinitiative sind unter cruft25@gmail.com zu erhalten.<br/>
 Nähere Informationen auf der Website der Initiative unter [https://tinyurl.com/cruft25](https://tinyurl.com/cruft25)
 
 
-<br/><br/>Zusätzlich finden Sie auf dieser Seite Aktuelles und Termine, Links und Publikationen sowie<br/>Diskussionsmöglichkeiten rund um dazu einschlägige Themen. <br/><br/> [Argumente gegen ein thermische Müll- und Klärschlammentsorgung auf einen Blick](https://github.com/pattram/cruft/wiki/thermal-waste-disposal)
+<br/><br/>Auf dieser Seite finden Sie Aktuelles und Termine, Links und Publikationen sowie<br/>Diskussionsmöglichkeiten rund um dazu einschlägige Themen. <br/><br/> [Argumente gegen ein thermische Müll- und Klärschlammentsorgung auf einen Blick](https://github.com/pattram/cruft/wiki/thermal-waste-disposal)
 
 ### Neuigkeiten
 
