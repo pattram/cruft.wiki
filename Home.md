@@ -24,10 +24,12 @@ für die anfallenden CO2-Zertifikate kommen. Dadurch würde 40 Jahre lang kein
 Interesse an fortschrittlichen Formen des Recyclings bestehen. Statt die knappen
 natürlichen Ressourcen optimal zu nutzen, würde möglichst viel verbrannt werden. Und
 die jetzt schon sehr hohen Fernwärmepreise würden unkontrollierbar weiter steigen.
+
+<br/><br/>
 Das geplante Energiewerk in Graz ist eine Energiewende in die falsche Richtung, in die
 fossile Vergangenheit statt in die emissionsfreie Zukunft. Riesige Mengen von Plastik
 und Kohlenstoff im Müll würden verbrannt werden. Das würde den Klimazielen
-widersprechen. Die Stadt Graz will bis 2040 klimaneutral sein. Um jährlich 120.000 t CO 2
+widersprechen. Die Stadt Graz will bis 2040 klimaneutral sein. Um jährlich 120.000 t CO2
 zu speichern, wären 6 Millionen gesunder Bäume nötig.
 <br/><br/>
 Neben der entstehenden Schadstoffbelastung verbleibt bei der Verbrennung von Müll
@@ -46,16 +48,16 @@ einer Wiederverwertung zugeführt werden können. „Restmüll sind Rohstoffe am
 falschen Ort“, wie einschlägige Expert:innen formulieren.
 
 <br/><br/>
-Unterschriftenlisten für die Bürgerinitiative sind unter cruft25@gmail.com zu erhalten.<br/>
-Nähere Informationen auf der Website der Initiative unter [https://tinyurl.com/cruft25](https://tinyurl.com/cruft25)
+Unterstützungsunterschriftenlisten für die Bürgerinitiative sind unter cruft25@gmail.com zu erhalten.<br/>
 
 
-<br/><br/>Auf dieser Seite finden Sie Aktuelles und Termine, Links und Publikationen sowie<br/>Diskussionsmöglichkeiten rund um dazu einschlägige Themen. <br/><br/> [Argumente gegen ein thermische Müll- und Klärschlammentsorgung auf einen Blick](https://github.com/pattram/cruft/wiki/thermal-waste-disposal)
+<br/><br/>Auf dieser Seite finden Sie zum Thema der Bürgerinitiative Aktuelles, Termine, Links und Publikationen sowie<br/>Diskussionsmöglichkeiten rund um dazu einschlägige Themen. <br/><br/> 
 
 ### Neuigkeiten
 
 > [Müllverbrennung ist kein Klimaschutz](https://www.ressourcenwende.net/blog/muellverbrennung-ist-kein-klimaschutz/)
 
+> [Argumente gegen ein thermische Müll- und Klärschlammentsorgung auf einen Blick](https://github.com/pattram/cruft/wiki/thermal-waste-disposal)
 > [Unvermeidbare Emissionen aus der Abfallbehandlung
 – Optionen auf dem Weg zur Klimaneutralität](https://epub.wupperinst.org/frontdoor/deliver/index/docId/8028/file/8028_Arnold.pdf)
 
