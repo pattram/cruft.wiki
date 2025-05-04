@@ -48,17 +48,16 @@ falschen Ort“, wie einschlägige Expert:innen formulieren.
 
 <br/><br/>
 Unterstützungsunterschriftenlisten für die Bürgerinitiative sind unter cruft25@gmail.com zu erhalten.<br/>
-
 <br/><br/>
-Weiters finden Sie auf dieser Seite zum Thema der Bürgerinitiative Links und Publikationen, sowie Termine und Diskussionsmöglichkeiten rund um dazu einschlägige Themen. <br/><br/> 
+Weiters finden Sie auf dieser Seite Links und Publikationen, sowie Termine und Diskussionsmöglichkeiten rund um einschlägige Themen. <br/><br/> 
 
 ### Neuigkeiten
 
 > [Müllverbrennung ist kein Klimaschutz](https://www.ressourcenwende.net/blog/muellverbrennung-ist-kein-klimaschutz/)
 
 > [Argumente gegen ein thermische Müll- und Klärschlammentsorgung auf einen Blick](https://github.com/pattram/cruft/wiki/thermal-waste-disposal)
-> [Unvermeidbare Emissionen aus der Abfallbehandlung
-– Optionen auf dem Weg zur Klimaneutralität](https://epub.wupperinst.org/frontdoor/deliver/index/docId/8028/file/8028_Arnold.pdf)
+
+> [Unvermeidbare Emissionen aus der Abfallbehandlung – Optionen auf dem Weg zur Klimaneutralität](https://epub.wupperinst.org/frontdoor/deliver/index/docId/8028/file/8028_Arnold.pdf)
 
 > [Wärmewende in Berlin: 100% erneuerbar und sozialverträglich](https://www.bund-berlin.de/service/publikationen/detail/publication/waermewende-in-berlin-100-erneuerbar-und-sozialvertraeglich/) <br/>
 
