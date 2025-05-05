@@ -55,6 +55,9 @@ Weiters finden Sie auf dieser Seite Links und Publikationen, sowie Termine und D
 
 > [Müllverbrennung ist kein Klimaschutz](https://www.ressourcenwende.net/blog/muellverbrennung-ist-kein-klimaschutz/)
 
+
+> [Für 50.000 Haushalte: Eine der größten Wärmepumpen Europas entsteht am Rhein](https://utopia.de/news/fuer-50000-haushalte-eine-der-groessten-waermepumpen-europas-entsteht-am-rhein_763744/)
+
 > [Argumente gegen ein thermische Müll- und Klärschlammentsorgung auf einen Blick](https://github.com/pattram/cruft/wiki/thermal-waste-disposal)
 
 > [Unvermeidbare Emissionen aus der Abfallbehandlung – Optionen auf dem Weg zur Klimaneutralität](https://epub.wupperinst.org/frontdoor/deliver/index/docId/8028/file/8028_Arnold.pdf)
