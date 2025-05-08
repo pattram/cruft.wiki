@@ -65,15 +65,14 @@ zurückzuzahlen über 40 Jahre durch Fernwärmekund:innen. Gleichzeitig blockier
 veraltete Technologie zukunftsfähige Lösungen wie Tiefenwärme, Großwärmepumpen oder
 Recycling.<br/>
 Die Bürgerinitiative für gesundheits- und klimaschonende Fernwärme lädt daher zu
-einem Informationsabend <br/>
-Ort: Schaumbad – Freies Atelierhaus Graz, Puchstraße 41 <br/>
-Datum: Montag 12.Mai <br/>
-Uhrzeit: 19 Uhr<br/>
-ein und ruft zur Beteiligung an der Umweltverträglichkeitsprüfung auf. Alle
+einem Informationsabend ein und ruft zur Beteiligung an der Umweltverträglichkeitsprüfung auf. Alle
 Wahlberechtigten aus Graz und Umgebung können bis 25. Mai mit ihrer Unterschrift
-bewirken, dass Gesundheits- und Klimafolgen des Projekts ernsthaft geprüft werden.
+bewirken, dass Gesundheits- und Klimafolgen des Projekts ernsthaft geprüft werden. <br/><br/>
+**Ort:** Schaumbad – Freies Atelierhaus Graz, Puchstraße 41 <br/>
+**Datum:** Montag 12. Mai 2025 <br/>
+**Uhrzeit:** 19 Uhr<br/>
+
 Unterschriftenlisten: cruft25@gmail.com
-Infos: https://tinyurl.com/cruft25
 
 
 
