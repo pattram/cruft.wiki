@@ -45,8 +45,7 @@ Fernwärmepreise gesenkt werden. Aber es gibt auch innovative Lösungen für ein
 sinnvollen Umgang mit dem Restmüll, über die große Teile des Mülls gewinnbringend
 einer Wiederverwertung zugeführt werden können. „Restmüll sind Rohstoffe am
 falschen Ort“, wie einschlägige Expert:innen formulieren.
-
-<br/><br/>
+<br/>
 Vorlage der Unterschriftenliste hier als PDF zum [Download](https://github.com/pattram/cruft/blob/main/listofsignatures.pdf)
 
 ### Aktuelles
