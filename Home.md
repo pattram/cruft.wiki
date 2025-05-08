@@ -57,17 +57,17 @@ Weiters finden Sie auf dieser Seite Links und Publikationen, sowie Termine und D
 #### Informationsabend zum geplanten „Energiewerk“ in Graz – Bürgerinitiative lädt ein
 
 Mitten in Graz soll eine große Müllverbrennungsanlage entstehen – getarnt als
-„Energiewerk“. Bis zu 118.000 Tonnen Müll pro Jahr, 120.000 Tonnen CO₂-Ausstoß,
+„Energiewerk“. Bis zu 118.000 t Müll pro Jahr, 120.000 t CO₂-Ausstoß ebenfalls pro Jahr,
 hochgiftige Emissionen und enorme Kosten für Bevölkerung und Klima: Das umstrittene
 Projekt wirft viele Fragen auf. <br/>
 Die Stadt hat kein Geld, will aber über 250 Millionen Euro Kredit aufnehmen –
-zurückzuzahlen über 40 Jahre durch Fernwärmekund:innen. Gleichzeitig blockiert die
-veraltete Technologie zukunftsfähige Lösungen wie Tiefenwärme, Großwärmepumpen oder
-Recycling.<br/>
+zurückzuzahlen werden es über in 40 Jahre die Fernwärmekund:innen. Gleichzeitig blockiert eine
+veraltete Technologie zukunftsfähige Lösungen wie Tiefenwärme, Großwärmepumpen und
+Müll-Recycling.<br/>
 Die Bürgerinitiative für gesundheits- und klimaschonende Fernwärme lädt daher zu
 einem Informationsabend ein und ruft zur Beteiligung an der Umweltverträglichkeitsprüfung auf. Alle
 Wahlberechtigten aus Graz und Umgebung können bis 25. Mai mit ihrer Unterschrift
-bewirken, dass Gesundheits- und Klimafolgen des Projekts ernsthaft geprüft werden. <br/><br/>
+bewirken, dass Gesundheits- und Klimafolgen des Projekts ernsthaft geprüft werden müssen. <br/><br/>
 **Ort:** Schaumbad – Freies Atelierhaus Graz, Puchstraße 41 <br/>
 **Datum:** Montag 12. Mai 2025 <br/>
 **Uhrzeit:** 19 Uhr<br/>
