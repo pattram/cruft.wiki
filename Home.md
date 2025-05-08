@@ -47,7 +47,7 @@ einer Wiederverwertung zugeführt werden können. „Restmüll sind Rohstoffe am
 falschen Ort“, wie einschlägige Expert:innen formulieren.
 
 <br/><br/>
-Vorlage der Unterschriftenliste hier als PDF zum [Download](https://github.com/pattram/cruft/blob/main/listofsignatures.pdf]
+Vorlage der Unterschriftenliste hier als PDF zum [Download](https://github.com/pattram/cruft/blob/main/listofsignatures.pdf)
 <br/><br/>
 Weiters finden Sie auf dieser Seite Links und Publikationen, sowie Termine und Diskussionsmöglichkeiten rund um einschlägige Themen. <br/><br/> 
 
@@ -72,7 +72,7 @@ bewirken, dass Gesundheits- und Klimafolgen des Projekts ernsthaft geprüft werd
 **Datum:** Montag 12. Mai 2025 <br/>
 **Uhrzeit:** 19 Uhr<br/>
 
-Vorlage der Unterschriftenliste hier als PDF zum [Download](https://github.com/pattram/cruft/blob/main/listofsignatures.pdf]
+Vorlage der Unterschriftenliste hier als PDF zum [Download](https://github.com/pattram/cruft/blob/main/listofsignatures.pdf)
 
 
 
