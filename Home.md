@@ -57,7 +57,7 @@ Weiters finden Sie auf dieser Seite Links und Publikationen, sowie Termine und D
 #### Informationsabend zum geplanten „Energiewerk“ in Graz – Bürgerinitiative lädt ein
 
 Mitten in Graz soll eine große Müllverbrennungsanlage entstehen – getarnt als
-„Energiewerk“. Bis zu 118.000 t Müll pro Jahr, 120.000 t CO₂-Ausstoß ebenfalls pro Jahr,
+„Energiewerk“. Bis zu 118.000 t Müll pro Jahr, ebenso viel Tonnen CO₂-Ausstoß pro Jahr,
 hochgiftige Emissionen und enorme Kosten für Bevölkerung und Klima: Das umstrittene
 Projekt wirft viele Fragen auf. <br/>
 Die Stadt hat kein Geld, will aber über 250 Millionen Euro Kredit aufnehmen –
