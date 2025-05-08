@@ -48,9 +48,6 @@ falschen Ort“, wie einschlägige Expert:innen formulieren.
 
 <br/><br/>
 Vorlage der Unterschriftenliste hier als PDF zum [Download](https://github.com/pattram/cruft/blob/main/listofsignatures.pdf)
-<br/><br/>
-Weiters finden Sie auf dieser Seite Links und Publikationen, sowie Termine und Diskussionsmöglichkeiten rund um einschlägige Themen. <br/><br/> 
-
 
 ### Aktuelles
 
