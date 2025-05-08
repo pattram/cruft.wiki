@@ -72,7 +72,7 @@ bewirken, dass Gesundheits- und Klimafolgen des Projekts ernsthaft geprüft werd
 **Datum:** Montag 12. Mai 2025 <br/>
 **Uhrzeit:** 19 Uhr<br/>
 
-Unterschriftenlisten: cruft25@gmail.com
+ Vorlage der Unterschriftenliste als PDF hier zum (Download)[https://github.com/pattram/cruft/blob/main/listofsignatures.pdf]
 
 
 
