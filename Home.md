@@ -51,6 +51,32 @@ Unterstützungsunterschriftenlisten für die Bürgerinitiative sind unter cruft2
 <br/><br/>
 Weiters finden Sie auf dieser Seite Links und Publikationen, sowie Termine und Diskussionsmöglichkeiten rund um einschlägige Themen. <br/><br/> 
 
+
+### Aktuelles
+
+#### Informationsabend zum geplanten „Energiewerk“ in Graz – Bürgerinitiative lädt ein
+
+Mitten in Graz soll eine große Müllverbrennungsanlage entstehen – getarnt als
+„Energiewerk“. Bis zu 118.000 Tonnen Müll pro Jahr, 120.000 Tonnen CO₂-Ausstoß,
+hochgiftige Emissionen und enorme Kosten für Bevölkerung und Klima: Das umstrittene
+Projekt wirft viele Fragen auf. <br/>
+Die Stadt hat kein Geld, will aber über 250 Millionen Euro Kredit aufnehmen –
+zurückzuzahlen über 40 Jahre durch Fernwärmekund:innen. Gleichzeitig blockiert die
+veraltete Technologie zukunftsfähige Lösungen wie Tiefenwärme, Großwärmepumpen oder
+Recycling.<br/>
+Die Bürgerinitiative für gesundheits- und klimaschonende Fernwärme lädt daher zu
+einem Informationsabend <br/>
+Ort: Schaumbad – Freies Atelierhaus Graz, Puchstraße 41 <br/>
+Datum: Montag 12.Mai <br/>
+Uhrzeit: 19 Uhr<br/>
+ein und ruft zur Beteiligung an der Umweltverträglichkeitsprüfung auf. Alle
+Wahlberechtigten aus Graz und Umgebung können bis 25. Mai mit ihrer Unterschrift
+bewirken, dass Gesundheits- und Klimafolgen des Projekts ernsthaft geprüft werden.
+Unterschriftenlisten: cruft25@gmail.com
+Infos: https://tinyurl.com/cruft25
+
+
+
 ### Neuigkeiten
 
 > [Müllverbrennung ist kein Klimaschutz](https://www.ressourcenwende.net/blog/muellverbrennung-ist-kein-klimaschutz/)
