@@ -45,12 +45,10 @@ Fernwärmepreise gesenkt werden. Aber es gibt auch innovative Lösungen für ein
 sinnvollen Umgang mit dem Restmüll, über die große Teile des Mülls gewinnbringend
 einer Wiederverwertung zugeführt werden können. „Restmüll sind Rohstoffe am
 falschen Ort“, wie einschlägige Expert:innen formulieren.
-<br/><br/>
-Vorlage der Unterschriftenliste hier als PDF zum [Download](https://github.com/pattram/cruft/blob/main/listofsignatures.pdf)
 
-### Aktuelles
+## Aktuelles
 
-#### Informationsabende zum geplanten „Energiewerk“ in Graz – Bürgerinitiative lädt ein
+### Informationsabende zum geplanten „Energiewerk“ in Graz – Bürgerinitiative lädt ein
 
 Mitten in Graz soll eine große Müllverbrennungsanlage entstehen –
 getarnt als „Energiewerk“. Bis zu 118.000 Tonnen Müll pro Jahr, 120.000
@@ -75,10 +73,18 @@ Fernwärmetarif garantieren würden!<br/><br/>
 **Ort:** Projekt Kooperatives Wohnen, Am Silberberg 17-24 (Südhof), Raaba<br/>
 **Uhrzeit:** 19 Uhr<br/>
 
-Vorlage der Unterschriftenliste hier als PDF zum [Download](https://github.com/pattram/cruft/blob/main/listofsignatures.pdf)
+### Die Bürgerinitiative benötigt mindestens 200 Unterstützungserklärungen
+damit sie ihre Einwendungen gegen das Energiewerk im Rahmen der Umweltverträglichkeitsprüfung einbringen kann.
+
+Eine Zusammenfassung der zentralen Argumente der Bürgerinitiative findet sich 
+[hier](https://github.com/pattram/cruft/blob/main/presentation.pdf) als PDF
 
 
-### Neuigkeiten
+Vorlage der Unterschriftenliste hier als PDF zum [Download](https://github.com/pattram/cruft/blob/main/listofsignatures.pdf).
+Rücksendung ausgefüllter Listen bis 21.5 (Poststempel) an Günter Eisenhut, Heinrich Heine-Straße 20, 8020 Graz.
+
+
+## Neuigkeiten
 
 > [Müllverbrennung ist kein Klimaschutz](https://www.ressourcenwende.net/blog/muellverbrennung-ist-kein-klimaschutz/)
 
