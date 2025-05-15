@@ -79,7 +79,7 @@ damit sie ihre Einwendungen gegen das Energiewerk im Rahmen der Umweltverträgli
 Eine Zusammenfassung der zentralen Argumente der Bürgerinitiative findet sich 
 [hier](https://github.com/pattram/cruft/blob/main/presentation.pdf) als PDF.
 
-Eine Vorlage der Unterschriftenliste für Unterstützungserklärungen findet sich [hier](https://github.com/pattram/cruft/blob/main/listofsignatures.pdf) als PDF.<br/>
+Eine Vorlage zum Ausdrucken für Unterstützungserklärungen findet sich [hier](https://github.com/pattram/cruft/blob/main/listofsignatures.pdf) als PDF.<br/>
 Rücksendung ausgefüllter Listen bis 21.5 (Poststempel) an Günter Eisenhut, Heinrich Heine-Straße 20, 8020 Graz.
 
 
