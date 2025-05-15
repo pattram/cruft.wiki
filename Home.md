@@ -66,7 +66,7 @@ durch Recycling blockieren. Obwohl diese einen günstigeren
 Fernwärmetarif garantieren würden!<br/><br/>
 
 
-#### Am Sonntag, 25. Mai 2025
+#### Am Freitag, 23. Mai 2025
 **Ort:** kunstGarten - Kunstraum &amp; Museum, Payer-Weyprecht-Str. 27, Graz<br/>
 **Uhrzeit:** 19 Uhr<br/>
 **Anmeldung erbeten unter:** +43(0)316 262787
