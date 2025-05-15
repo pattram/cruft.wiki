@@ -77,10 +77,9 @@ Fernwärmetarif garantieren würden!<br/><br/>
 damit sie ihre Einwendungen gegen das Energiewerk im Rahmen der Umweltverträglichkeitsprüfung einbringen kann.
 
 Eine Zusammenfassung der zentralen Argumente der Bürgerinitiative findet sich 
-[hier](https://github.com/pattram/cruft/blob/main/presentation.pdf) als PDF
+[hier](https://github.com/pattram/cruft/blob/main/presentation.pdf) als PDF.
 
-
-Vorlage der Unterschriftenliste hier als PDF zum [Download](https://github.com/pattram/cruft/blob/main/listofsignatures.pdf).
+Eine Vorlage der Unterschriftenliste für Unterstützungserklärungen findet sich [hier](https://github.com/pattram/cruft/blob/main/listofsignatures.pdf) als PDF.<br/>
 Rücksendung ausgefüllter Listen bis 21.5 (Poststempel) an Günter Eisenhut, Heinrich Heine-Straße 20, 8020 Graz.
 
 
