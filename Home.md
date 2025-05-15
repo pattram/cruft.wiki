@@ -50,7 +50,7 @@ Vorlage der Unterschriftenliste hier als PDF zum [Download](https://github.com/p
 
 ### Aktuelles
 
-#### Informationsabend zum geplanten „Energiewerk“ in Graz – Bürgerinitiative lädt ein
+#### Informationsabende zum geplanten „Energiewerk“ in Graz – Bürgerinitiative lädt ein
 
 Mitten in Graz soll eine große Müllverbrennungsanlage entstehen –
 getarnt als „Energiewerk“. Bis zu 118.000 Tonnen Müll pro Jahr, 120.000
@@ -64,15 +64,18 @@ Fernwärmekund:innen. <br/><br/>Gleichzeitig würde diese veraltete Technologie
 Tiefenwärme, Großwärmepumpen, Solarthermie oder Kreislaufwirtschaft
 durch Recycling blockieren. Obwohl diese einen günstigeren
 Fernwärmetarif garantieren würden!<br/><br/>
-Die Bürgerinitiative für gesundheits- und klimaschonende
-Fernwärme lädt daher zu Informationsabende<br/><br/>
+
+
+#### Am Sonntag, 25. Mai 2025
+**Ort:** kunstGarten - Kunstraum &amp; Museum, Payer-Weyprecht-Str. 27, Graz<br/>
+**Uhrzeit:** 19 Uhr<br/>
+**Anmeldung erbeten unter:** +43(0)316 262787
 
 #### Am Sonntag, 25. Mai 2025
 **Ort:** Projekt Kooperatives Wohnen, Am Silberberg 17-24 (Südhof), Raaba<br/>
 **Uhrzeit:** 19 Uhr<br/>
 
 Vorlage der Unterschriftenliste hier als PDF zum [Download](https://github.com/pattram/cruft/blob/main/listofsignatures.pdf)
-
 
 
 ### Neuigkeiten
