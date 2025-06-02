@@ -4,9 +4,9 @@
 
 <br/><br/>
 
-Die Bürgerinitiative für eine klima- und gesundheitsschonende Fernwärmeversorgung hat am 28. Mai im Umweltverträglichkeitsprüfungsverfahren ihre Einsprüche abgegeben. <br/>
+Die Bürgerinitiative für eine klima- und gesundheitsschonende Fernwärmeversorgung hat am 28. Mai im Umweltverträglichkeitsprüfungsverfahren ihre Einsprüche abgegeben. <br/><br/>
 **Wir danken herzlichst allen 534 Unterstützer:innen!**
-<br/>
+<br/><br/>
 Wir halten das Werk
 für nicht genehmigungsfähig und fordern eine ehrliche Bewertung von bereits verfügbaren, ökologisch sinnvollen Alternativen zur Fernwärme­versorgung und zur Müllentsorgung, strengere Umweltauflagen, eine Begrenzung von CO₂-Emissionen und eine der realen Situation im Luftsanierungsgebiet Graz angepasste Neuberechnung der Immissionswerte..
 
@@ -14,15 +14,15 @@ Die Hauptkritikpunkte an den Einreichunterlagen im Rahmen der UVP sind:
 
 1. Keine Berücksichtigung der Auswirkungen der Klimakrise
 2. Das Energiewerk ist inkompatibel mit langfristigen Klimazielen
-3. Es wurde in den Einreichunterlagen fälschlicerweise als Mitverbrennungsanlage klassifiziert
-4. Die von den Projekbewerbern behaupetet Dekarbonisierung ist nicht gewährleistet
-5. Müllverbrennung ist nicht alternativlos
-6. die verwendetetenb Technologien sind nicht optimal gewählt
+3. Es wurde in den Einreichunterlagen fälschlicherweise als Mitverbrennungsanlage klassifiziert
+4. Die von den Projekwerbern behauptete Dekarbonisierung ist nicht gewährleistet
+5. Müllverbrennung - wie von der von den Projekwerbern behauptet - ist nicht alternativlos
+6. Die verwendeteten Technologien sind nicht optimal gewählt
 7. Die Immissionsberechnungen in den Einreichunterlagen sind unvollständig
 8. Zukünftige EU-Vorgaben wurde in der Planung ungenügend berücksichtigt
-9. Mit Kreislaufwirtschaft hat das Projekt, wie fälscherweise von den Porjektwerber behauptet, nicht zu tun.
+9. Mit Kreislaufwirtschaft hat das Projekt, wie fälscherweise von den Projektwerber behauptet, nichts zu tun.
 
-Das bei der UVP eigenreichte Originaldokument der Einwendungen findet sich 
+Das von der Initiative bei der UVP eingereichte Originaldokument der Einwendungen findet sich 
 [hier](https://github.com/pattram/cruft/blob/main/objections.pdf).
 
 Eine am 29.5.2025 ergangene Pressemitteilung findet
