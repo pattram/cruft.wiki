@@ -14,7 +14,7 @@ Die Hauptkritikpunkte an den Einreichunterlagen im Rahmen der UVP sind:
 
 1. Keine Berücksichtigung der Auswirkungen der Klimakrise
 2. Das Energiewerk ist inkompatibel mit langfristigen Klimazielen
-3. Es wurde in den Einreichunterlagen fälschlicherweise als Mitverbrennungsanlage klassifiziert, was höhere Emissionsgrenzwerte ermöglicht
+3. Das Energiewerk wurde in den Einreichunterlagen fälschlicherweise als Mitverbrennungsanlage klassifiziert, was höhere Emissionsgrenzwerte ermöglicht
 4. Die von den Projektwerbern behauptete Dekarbonisierung der Fernwärmeversorgung ist durch das Projekt nicht gewährleistet
 5. Müllverbrennung - wie von den Projekwerbern behauptet - ist nicht alternativlos
 6. Die verwendeten Technologien sind nicht optimal gewählt
