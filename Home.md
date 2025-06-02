@@ -16,11 +16,11 @@ Die Hauptkritikpunkte an den Einreichunterlagen im Rahmen der UVP sind:
 2. Das Energiewerk ist inkompatibel mit langfristigen Klimazielen
 3. Es wurde in den Einreichunterlagen fälschlicherweise als Mitverbrennungsanlage klassifiziert
 4. Die von den Projekwerbern behauptete Dekarbonisierung ist nicht gewährleistet
-5. Müllverbrennung - wie von der von den Projekwerbern behauptet - ist nicht alternativlos
-6. Die verwendeteten Technologien sind nicht optimal gewählt
+5. Müllverbrennung - wie von den Projekwerbern behauptet - ist nicht alternativlos
+6. Die verwendeten Technologien sind nicht optimal gewählt
 7. Die Immissionsberechnungen in den Einreichunterlagen sind unvollständig
 8. Zukünftige EU-Vorgaben wurde in der Planung ungenügend berücksichtigt
-9. Mit Kreislaufwirtschaft hat das Projekt, wie fälscherweise von den Projektwerber behauptet, nichts zu tun.
+9. Mit Kreislaufwirtschaft hat das Projekt - wie fälschlicherweise von den Projektwerber behauptet - nichts zu tun.
 
 Das von der Initiative bei der UVP eingereichte Originaldokument der Einwendungen findet sich 
 [hier](https://github.com/pattram/cruft/blob/main/objections.pdf).
