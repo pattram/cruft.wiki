@@ -4,6 +4,27 @@
 
 <br/><br/>
 
+Die Bürgerinitiative für eine klima- und gesundheitsschonende Fernwärmeversorgung hat am 28. Mai im Umweltverträglichkeitsprüfungsverfahren ihre Einsprüche abgegeben. Wir danken herzlichst allen 534 Unterstützer:innen.
+Wir halte  das Werk
+für nicht genehmigungsfähig und fordern eine ehrliche Bewertung von bereits verfügbaren, ökologisch sinnvollen Alternativen zur Fernwärme­versorgung und zur Müllentsorgung, strengere Umweltauflagen, eine Begrenzung von CO₂-Emissionen und eine der realen Situation im Luftsanierungsgebiet Graz angepasste Neuberechnung der Immissionswerte..
+
+Die Hauptkritikpunkte an den Einreichunterlagen im Rahmen der UVP sind:
+
+1. Keine Berücksichtigung der Auswirkungen der Klimakrise
+2. Das Energiewerk ist inkompatibel mit langfristigen Klimazielen
+3. Es wurde in den Einreichunterlagen fälschlicerweise als Mitverbrennungsanlage klassifiziert
+4. Die von den Projekbewerbern behaupetet Dekarbonisierung ist nicht gewährleistet
+5. Müllverbrennung ist nicht alternativlos
+6. die verwendetetenb Technologien sind nicht optimal gewählt
+7. Die Immissionsberechnungen in den Einreichunterlagen sind unvollständig
+8. Zukünftige EU-Vorgaben wurde in der Planung ungenügend berücksichtigt
+9. Mit Kreislaufwirtschaft hat das Projekt, wie fälscherweise von den Porjektwerber behauptet, nicht zu tun.
+
+Das bei der UVP eigenreichte Originaldokument der Eiwenndungen findet sich 
+[hier](https://github.com/pattram/cruft/blob/main/objections.pdf) als PDF.
+
+Eine am 29.5.2025 ergangene Pressemitteilung findet
+[hier](https://github.com/pattram/cruft/blob/main/pressrelease.pdf) als PDF. Es enthält eine Zusammenfassung der Einwendungen in Kurzform.
 
 Eine Zusammenfassung der zentralen Argumente der Bürgerinitiative findet sich 
 [hier](https://github.com/pattram/cruft/blob/main/presentation.pdf) als PDF.
