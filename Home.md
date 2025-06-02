@@ -5,7 +5,7 @@
 <br/><br/>
 
 Die Bürgerinitiative für eine klima- und gesundheitsschonende Fernwärmeversorgung hat am 28. Mai im Umweltverträglichkeitsprüfungsverfahren ihre Einsprüche abgegeben. <br/><br/>
-**Wir danken herzlichst allen 534 Unterstützer:innen!**
+**Wir danken herzlichst allen 534 Unterstützer:innen der Initiative!**
 <br/><br/>
 Wir halten das Werk
 für nicht genehmigungsfähig und fordern eine ehrliche Bewertung von bereits verfügbaren, ökologisch sinnvollen Alternativen zur Fernwärme­versorgung und zur Müllentsorgung, strengere Umweltauflagen, eine Begrenzung von CO₂-Emissionen und eine der realen Situation im Luftsanierungsgebiet Graz angepasste Neuberechnung der Immissionswerte..
