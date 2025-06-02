@@ -4,7 +4,7 @@
 
 <br/><br/>
 
-Die Bürgerinitiative für eine klima- und gesundheitsschonende Fernwärmeversorgung hat am 28. Mai im Umweltverträglichkeitsprüfungsverfahren ihre Einsprüche abgegeben. <br/><br/>
+Die Bürgerinitiative für eine klima- und gesundheitsschonende Fernwärmeversorgung hat am 28. Mai fristgerecht im Umweltverträglichkeitsprüfungsverfahren ihre Einsprüche abgegeben. <br/><br/>
 **Wir danken herzlichst allen 534 Unterstützer:innen der Initiative!**
 <br/><br/>
 Wir halten das Werk
