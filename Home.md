@@ -25,9 +25,9 @@ Die Hauptkritikpunkte an den Einreichunterlagen im Rahmen der UVP sind:
 Das von der Initiative bei der UVP eingereichte Originaldokument der Einwendungen findet sich 
 [hier](https://github.com/pattram/cruft/blob/main/objections.pdf).
 
-Eine am 29.5.2025 ergangene Pressemitteilung findet
-[hier](https://github.com/pattram/cruft/blob/main/pressrelease.pdf). <br/>
-Es enthält eine Zusammenfassung der Einwendungen in Kurzform.
+Eine am 29.5.2025 ausgesendete Pressemitteilung findet
+[hier](https://github.com/pattram/cruft/blob/main/pressrelease.pdf).
+Sie enthält eine Kurzzusammenfassung der Einwendungen.
 
 
 ## Neuigkeiten
