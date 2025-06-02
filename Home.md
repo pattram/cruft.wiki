@@ -22,7 +22,7 @@ Die Hauptkritikpunkte an den Einreichunterlagen im Rahmen der UVP sind:
 8. Zukünftige EU-Vorgaben wurden in der Planung ungenügend berücksichtigt
 9. Mit Kreislaufwirtschaft hat das Projekt - wie fälschlicherweise von den Projektwerber behauptet - nichts zu tun.
 
-Das von der Initiative im Rahmen der UVP eingereichte Originaldokument der Einwendungen findet sich 
+Das von der Initiative im Rahmen der UVP eingereichte **Originaldokument der Einwendungen** findet sich 
 [hier](https://github.com/pattram/cruft/blob/main/objections.pdf).
 
 Eine am 29.5.2025 ausgesendete Pressemitteilung findet
