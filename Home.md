@@ -1,6 +1,6 @@
 # Bürgerinitiative für eine klima- und gesundheitsschonende Fernwärmeversorgung für Graz
 
-<img src="https://github.com/pattram/cruft/blob/main/poster.jpg" width="100" /> 
+<img src="https://github.com/pattram/cruft/blob/main/poster.jpg" width="150" /> 
 
 <br/><br/>
 
