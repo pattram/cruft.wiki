@@ -8,7 +8,7 @@ Die Bürgerinitiative für eine klima- und gesundheitsschonende Fernwärmeversor
 **Wir danken nochmals herzlichst allen 534 Unterstützer:innen der Initiative!**
 <br/><br/>
 Wir halten das Werk
-für nicht genehmigungsfähig und fordern eine ehrliche Bewertung von bereits verfügbaren, ökologisch sinnvollen Alternativen zur Fernwärme­versorgung und zur Müllentsorgung, strengere Umweltauflagen, eine Begrenzung von CO₂-Emissionen und eine der realen Situation im Luftsanierungsgebiet Graz angepasste Neuberechnung der Immissionswerte..
+für nicht genehmigungsfähig und fordern eine ehrliche Bewertung von bereits verfügbaren, ökologisch sinnvollen Alternativen zur Fernwärme­versorgung und zur Müllentsorgung, strengere Umweltauflagen, eine Begrenzung von CO₂-Emissionen und eine der realen Umweltsituation im Luftsanierungsgebiet Graz angepasste Neuberechnung der Immissionswerte.
 
 Die Hauptkritikpunkte an den Einreichunterlagen im Rahmen der UVP sind:
 
