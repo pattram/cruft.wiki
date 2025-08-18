@@ -8,8 +8,7 @@ Energiesystems sollte der Vorzug gegeben werden!**
 
 
 
-## Sinnvolle Alternativen gemäß der Inititative "Emissionsfreie Nahwärme für Graz"
-
+## Sinnvolle Alternativen gemäß der Bürgerinitiative für eine klima- und gesundheitsschonende Fernwärmeversorgung für Graz
 ### Kompostwerk
 
 Erzeugung von Kompost aus Biomüll, der derzeit zu 90% getrocknet und
