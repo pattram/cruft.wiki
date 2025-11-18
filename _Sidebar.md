@@ -10,4 +10,3 @@
 * [Initiativen rund um das Thema Climate Change](https://github.com/pattram/cruft/wiki/initiatives)
 * [Diskussionen](https://github.com/pattram/cruft/discussions)
 * [Plakatentwürfe](https://github.com/pattram/cruft/wiki/placards)
-* [Termine](https://github.com/pattram/cruft/wiki/appointments)
